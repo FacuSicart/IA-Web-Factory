@@ -1,0 +1,1 @@
+{"component": "testimonials_cards", "type": "testimonials", "fields": {"headline": {"type": "string"}, "body": {"type": "string"}, "testimonials": {"type": "array", "items": {"text": "string", "author": "string"}}}}

@@ -1,0 +1,16 @@
+<section class="team-circle section" id="{{ section_id | default('equipo') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="team-circle__row">
+      {% for member in data['items'] %}
+      <div class="team-circle__item reveal reveal--delay-{{ loop.index }}">
+        <div class="avatar avatar--lg">{{ member['name'][0] | upper }}</div>
+        <strong class="team-circle__name">{{ member['name'] }}</strong>
+        <span class="team-circle__role">{{ member.get('role', '') }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+<section class="services-grid section" id="{{ section_id | default('servicios') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="services-grid__grid">
+      {% for item in data['items'] %}
+      <div class="services-grid__item reveal reveal--delay-{{ loop.index }}">
+        <span class="services-grid__num">{{ '%02d' % loop.index }}</span>
+        <h3 class="services-grid__title">{{ item['title'] }}</h3>
+        <p class="services-grid__desc">{{ item['description'] }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

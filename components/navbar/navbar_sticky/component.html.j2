@@ -1,0 +1,16 @@
+<nav class="navbar-sticky" id="{{ section_id | default('navbar') }}">
+  <div class="navbar-sticky__inner container">
+    <a href="#hero" class="navbar-sticky__brand">{% if data.get('logo_url') %}<img src="{{ data['logo_url'] }}" alt="{{ data['brand'] }}" class="navbar-sticky__logo">{% else %}{{ data['brand'] }}{% endif %}</a>
+    <button class="navbar-sticky__toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar-sticky__links" role="list">
+      {% for item in data['navigation_items'] %}
+      <li><a href="{{ item['url'] }}">{{ item['label'] }}</a></li>
+      {% endfor %}
+    </ul>
+    {% if data.get('cta_label') %}
+    <a href="{{ data.get('cta_link', '#contacto') }}" class="btn btn--primary btn--sm navbar-sticky__cta">{{ data['cta_label'] }}</a>
+    {% endif %}
+  </div>
+</nav>

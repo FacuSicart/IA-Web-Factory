@@ -1,0 +1,7 @@
+{
+  "name": "minimal_light",
+  "display_name": "Minimal Light",
+  "description": "Tema claro y limpio para negocios modernos",
+  "google_fonts": "Inter:wght@300;400;500;600;700",
+  "recommended_for": ["consultora", "tecnologia", "servicios", "startup"]
+}

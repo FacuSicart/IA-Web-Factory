@@ -1,0 +1,1 @@
+{"component": "benefits_cards", "type": "benefits", "fields": {"headline": {"type": "string"}, "body": {"type": "string"}, "items": {"type": "array", "items": {"icon": "string", "title": "string", "description": "string"}}}}

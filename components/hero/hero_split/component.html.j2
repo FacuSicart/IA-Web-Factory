@@ -1,0 +1,46 @@
+<section class="hero" id="{{ section_id | default('hero') }}">
+  <div class="hero__bg"></div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      {% if data.badge %}
+      <span class="hero__badge">{{ data.badge }}</span>
+      {% endif %}
+      <h1 class="hero__headline">{{ data.headline | default('Bienvenidos') }}</h1>
+      {% if data.body %}
+      <p class="hero__body">{{ data.body }}</p>
+      {% endif %}
+      <div class="hero__actions">
+        {% if data.cta_text %}
+        <a href="{{ data.cta_link | default('#contacto') }}" class="btn btn-primary btn-lg">{{ data.cta_text }}</a>
+        {% endif %}
+        {% if data.secondary_cta_text and data.secondary_cta_link %}
+        <a href="{{ data.secondary_cta_link }}" class="btn btn-outline btn-lg">{{ data.secondary_cta_text }}</a>
+        {% endif %}
+      </div>
+      {% if data.stats %}
+      <div class="hero__stats">
+        {% for stat in data.stats %}
+        <div class="hero__stat">
+          <strong>{{ stat.value }}</strong>
+          <span>{{ stat.label }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    <div class="hero__visual">
+      {% if data.hero_image_url %}
+      <img src="{{ data.hero_image_url }}" alt="{{ data.image_alt | default(data.headline | default('Imagen principal')) }}" class="hero__image">
+      {% else %}
+      <div class="hero__visual-inner">
+        <div class="hero__icon-grid">
+          <div class="hero__icon-card">💪</div>
+          <div class="hero__icon-card hero__icon-card--accent">🏋️</div>
+          <div class="hero__icon-card">🔥</div>
+          <div class="hero__icon-card hero__icon-card--accent">⚡</div>
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

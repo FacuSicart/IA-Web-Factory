@@ -1,0 +1,33 @@
+{
+  "primary_color": "#0d1b2a",
+  "secondary_color": "#f4f6f8",
+  "accent_color": "#1565c0",
+  "background_color": "#ffffff",
+  "text_color": "#212121",
+  "font_heading": "Roboto",
+  "font_body": "Roboto",
+  "visual_tone": "Corporativo, serio y confiable",
+  "button_style": "sharp",
+  "primary_color_source": "theme",
+  "secondary_color_source": "theme",
+  "accent_color_source": "theme",
+  "typography_source": "theme",
+  "logo_palette": [],
+  "visual_identity": {
+    "mood": { "value": "professional", "source": "industry_recommendation", "confidence": 0.75 },
+    "palette": { "value": "corporate_blue", "source": "industry_recommendation", "confidence": 0.75 },
+    "spacing": { "value": "airy", "source": "industry_recommendation", "confidence": 0.75 },
+    "corner_radius": { "value": "sharp", "source": "industry_recommendation", "confidence": 0.75 },
+    "shadow_style": { "value": "subtle", "source": "industry_recommendation", "confidence": 0.75 },
+    "button_style": { "value": "outlined", "source": "industry_recommendation", "confidence": 0.75 },
+    "card_style": { "value": "bordered", "source": "industry_recommendation", "confidence": 0.75 },
+    "hero_style": { "value": "executive", "source": "industry_recommendation", "confidence": 0.75 },
+    "icon_style": { "value": "outlined", "source": "industry_recommendation", "confidence": 0.75 },
+    "typography_style": { "value": "authoritative", "source": "industry_recommendation", "confidence": 0.75 },
+    "animation_level": { "value": "low", "source": "industry_recommendation", "confidence": 0.75 },
+    "imagery_style": { "value": "business", "source": "industry_recommendation", "confidence": 0.75 },
+    "section_density": { "value": "comfortable", "source": "industry_recommendation", "confidence": 0.75 },
+    "cta_style": { "value": "structured", "source": "industry_recommendation", "confidence": 0.75 },
+    "background_style": { "value": "clean", "source": "industry_recommendation", "confidence": 0.75 }
+  }
+}

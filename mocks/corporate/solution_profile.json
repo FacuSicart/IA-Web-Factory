@@ -1,0 +1,55 @@
+{
+  "solution_type": "institutional_site",
+  "requested_solution_type": null,
+  "requested_platform": null,
+  "requested_builder": null,
+  "recommended_solution_type": "institutional_site",
+  "technical_recommendation": {
+    "platform": "wordpress",
+    "builder": "wordpress",
+    "reason": "Sitio que requiere gestión de contenido administrable. WordPress ofrece CMS robusto con bajo costo de mantenimiento."
+  },
+  "delivery_recommendation": {
+    "builder": "html_onepage",
+    "reason": "wordpress no está disponible en AI Web Factory. Se genera una preview HTML estática hasta que el Builder esté listo."
+  },
+  "fallback_builder": "html_onepage",
+  "decision_source": "system_recommendation",
+  "support_level": "preview",
+  "supported_now": false,
+  "can_generate_preview": true,
+  "complexity": "medium",
+  "page_strategy": {
+    "mode": "multi_page",
+    "estimated_pages": 5
+  },
+  "required_capabilities": {
+    "cms": true,
+    "authentication": false,
+    "roles": false,
+    "payments": false,
+    "inventory": false,
+    "products": false,
+    "orders": false,
+    "booking": false,
+    "blog": false,
+    "contact_form": true,
+    "whatsapp": false,
+    "maps": true,
+    "analytics": false
+  },
+  "architecture_reasoning": [
+    "El tipo de solución requerida es: institutional_site.",
+    "La solución técnica ideal es wordpress (Sitio que requiere gestión de contenido administrable. WordPress ofrece CMS robusto con bajo costo de mantenimiento.)",
+    "AI Web Factory entrega actualmente usando html_onepage. Nivel de soporte actual: preview."
+  ],
+  "warnings": [
+    "La solución entregada es una aproximación visual. No incluye las funcionalidades del Builder solicitado."
+  ],
+  "open_questions": [
+    "¿Cuál es el número de WhatsApp del negocio?",
+    "¿Cuál es la dirección física de la empresa?",
+    "¿Cuántos sectores o divisiones tiene la empresa?"
+  ],
+  "future_builders": ["wordpress"]
+}

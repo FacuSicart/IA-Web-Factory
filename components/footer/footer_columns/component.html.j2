@@ -1,0 +1,27 @@
+<footer class="footer-columns" id="{{ section_id | default('footer') }}">
+  <div class="container">
+    <div class="footer-columns__grid">
+      <div class="footer-columns__col">
+        <a href="#hero" class="footer-columns__brand">{{ data['brand'] }}</a>
+        {% if data.get('tagline') %}<p class="footer-columns__tagline">{{ data['tagline'] }}</p>{% endif %}
+      </div>
+      <div class="footer-columns__col">
+        <h4 class="footer-columns__title">Navegación</h4>
+        <nav class="footer-columns__nav">
+          {% for item in data.get('navigation_items', []) %}
+          <a href="{{ item['url'] }}">{{ item['label'] }}</a>
+          {% endfor %}
+        </nav>
+      </div>
+      <div class="footer-columns__col">
+        <h4 class="footer-columns__title">Contacto</h4>
+        {% if data.get('phone') %}<p class="footer-columns__contact">📞 {{ data['phone'] }}</p>{% endif %}
+        {% if data.get('email') %}<p class="footer-columns__contact">✉ <a href="mailto:{{ data['email'] }}">{{ data['email'] }}</a></p>{% endif %}
+        {% if data.get('address') %}<p class="footer-columns__contact">📍 {{ data['address'] }}</p>{% endif %}
+      </div>
+    </div>
+    <div class="footer-columns__bottom">
+      <span>&copy; <span class="js-year">2025</span> {{ data['brand'] }}. Todos los derechos reservados.</span>
+    </div>
+  </div>
+</footer>

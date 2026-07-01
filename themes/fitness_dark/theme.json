@@ -1,0 +1,7 @@
+{
+  "name": "fitness_dark",
+  "display_name": "Fitness Dark",
+  "description": "Tema oscuro energético para gimnasios y deportes",
+  "google_fonts": "Montserrat:wght@400;600;700;900|Open+Sans:wght@300;400;500",
+  "recommended_for": ["gimnasio", "fitness", "deporte", "crossfit"]
+}

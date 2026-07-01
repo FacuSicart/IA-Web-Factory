@@ -1,0 +1,24 @@
+{
+  "builders": {
+    "html_onepage": {
+      "available": true,
+      "support_level": "native"
+    },
+    "wordpress": {
+      "available": false,
+      "support_level": "unsupported"
+    },
+    "woocommerce": {
+      "available": false,
+      "support_level": "unsupported"
+    },
+    "shopify": {
+      "available": false,
+      "support_level": "unsupported"
+    },
+    "nextjs": {
+      "available": false,
+      "support_level": "unsupported"
+    }
+  }
+}

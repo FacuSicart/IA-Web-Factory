@@ -1,0 +1,29 @@
+.schedule__wrapper { overflow-x: auto; border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.schedule__table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  font-size: 1rem;
+}
+.schedule__table thead tr {
+  background: var(--color-accent);
+  color: #fff;
+}
+.schedule__table th {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+.schedule__table td {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+.schedule__table tbody tr:last-child td { border-bottom: none; }
+.schedule__table tbody tr:hover { background: var(--color-surface-alt); }
+.schedule__day { font-weight: 600; color: var(--color-heading); }
+.schedule__hours { color: var(--color-text-muted); font-size: 0.95rem; }

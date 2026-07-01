@@ -1,0 +1,196 @@
+{
+  "theme_map": {
+    "gimnasio":    "fitness_dark",
+    "fitness":     "fitness_dark",
+    "deporte":     "fitness_dark",
+    "crossfit":    "fitness_dark",
+    "box":         "fitness_dark",
+    "pilates":     "fitness_light",
+    "yoga":        "fitness_light",
+    "abogado":     "lawyer_professional",
+    "abogada":     "lawyer_professional",
+    "juridico":    "lawyer_professional",
+    "jurídico":    "lawyer_professional",
+    "legal":       "lawyer_professional",
+    "notario":     "lawyer_professional",
+    "escribano":   "lawyer_professional",
+    "medico":      "medical_clean",
+    "médico":      "medical_clean",
+    "salud":       "medical_clean",
+    "clinica":     "medical_clean",
+    "clínica":     "medical_clean",
+    "dental":      "medical_clean",
+    "odontologia": "medical_clean",
+    "psicologia":  "medical_clean",
+    "nutricion":   "medical_clean",
+    "veterinaria": "medical_clean",
+    "restaurant":  "restaurant_modern",
+    "restaurante": "restaurant_modern",
+    "bar":         "restaurant_modern",
+    "cafe":        "restaurant_modern",
+    "gastronomia": "restaurant_modern",
+    "bodega":      "restaurant_modern",
+    "parrilla":    "restaurant_modern",
+    "startup":     "startup_gradient",
+    "saas":        "startup_gradient",
+    "tecnologia":  "startup_gradient",
+    "software":    "startup_gradient",
+    "tech":        "startup_gradient",
+    "plataforma":  "startup_gradient",
+    "empresa":     "corporate_blue",
+    "consultora":  "corporate_blue",
+    "finanzas":    "corporate_blue",
+    "contabilidad": "corporate_blue",
+    "seguros":     "corporate_blue",
+    "inmobiliaria": "corporate_blue"
+  },
+  "variant_map": [
+    {"industry": "restaurant",  "component": "navbar", "variant": "navbar_transparent"},
+    {"industry": "restaurante", "component": "navbar", "variant": "navbar_transparent"},
+    {"industry": "bar",         "component": "navbar", "variant": "navbar_transparent"},
+    {"industry": "cafe",        "component": "navbar", "variant": "navbar_transparent"},
+    {"industry": "gastronomia", "component": "navbar", "variant": "navbar_transparent"},
+    {"industry": "abogado",     "component": "navbar", "variant": "navbar_cta"},
+    {"industry": "juridico",    "component": "navbar", "variant": "navbar_cta"},
+    {"industry": "legal",       "component": "navbar", "variant": "navbar_cta"},
+    {"industry": "startup",     "component": "navbar", "variant": "navbar_cta"},
+    {"industry": "saas",        "component": "navbar", "variant": "navbar_cta"},
+    {"industry": "gimnasio",    "component": "hero",   "variant": "hero_split"},
+    {"industry": "fitness",     "component": "hero",   "variant": "hero_fullscreen"},
+    {"industry": "crossfit",    "component": "hero",   "variant": "hero_fullscreen"},
+    {"industry": "abogado",     "component": "hero",   "variant": "hero_center"},
+    {"industry": "juridico",    "component": "hero",   "variant": "hero_center"},
+    {"industry": "legal",       "component": "hero",   "variant": "hero_center"},
+    {"industry": "notario",     "component": "hero",   "variant": "hero_center"},
+    {"industry": "restaurant",  "component": "hero",   "variant": "hero_gradient"},
+    {"industry": "restaurante", "component": "hero",   "variant": "hero_gradient"},
+    {"industry": "startup",     "component": "hero",   "variant": "hero_gradient"},
+    {"industry": "saas",        "component": "hero",   "variant": "hero_gradient"},
+    {"industry": "tech",        "component": "hero",   "variant": "hero_gradient"},
+    {"industry": "gimnasio",    "component": "benefits", "variant": "benefits_icons"},
+    {"industry": "fitness",     "component": "benefits", "variant": "benefits_icons"},
+    {"industry": "abogado",     "component": "benefits", "variant": "benefits_grid"},
+    {"industry": "juridico",    "component": "benefits", "variant": "benefits_grid"},
+    {"industry": "legal",       "component": "benefits", "variant": "benefits_grid"},
+    {"industry": "abogado",     "component": "services", "variant": "services_alternating"},
+    {"industry": "juridico",    "component": "services", "variant": "services_alternating"},
+    {"industry": "legal",       "component": "services", "variant": "services_alternating"},
+    {"industry": "restaurant",  "component": "services", "variant": "services_icons"},
+    {"industry": "restaurante", "component": "services", "variant": "services_icons"},
+    {"industry": "gimnasio",    "component": "pricing", "variant": "pricing_featured"},
+    {"industry": "fitness",     "component": "pricing", "variant": "pricing_featured"},
+    {"industry": "abogado",     "component": "testimonials", "variant": "testimonials_quotes"},
+    {"industry": "juridico",    "component": "testimonials", "variant": "testimonials_quotes"},
+    {"industry": "restaurant",  "component": "testimonials", "variant": "testimonials_quotes"},
+    {"industry": "startup",     "component": "faq",    "variant": "faq_accordion"},
+    {"industry": "abogado",     "component": "footer", "variant": "footer_columns"},
+    {"industry": "juridico",    "component": "footer", "variant": "footer_columns"},
+    {"industry": "legal",       "component": "footer", "variant": "footer_columns"},
+    {"industry": "restaurant",  "component": "footer", "variant": "footer_center"},
+    {"industry": "restaurante", "component": "footer", "variant": "footer_center"},
+    {"industry": "startup",     "component": "footer", "variant": "footer_corporate"},
+    {"industry": "saas",        "component": "footer", "variant": "footer_corporate"}
+  ],
+  "section_id_map": {
+    "navbar":       {"id": null,          "label": null},
+    "hero":         {"id": "hero",        "label": "Inicio"},
+    "benefits":     {"id": "beneficios",  "label": "Beneficios"},
+    "services":     {"id": "servicios",   "label": "Servicios"},
+    "pricing":      {"id": "planes",      "label": "Planes"},
+    "schedule":     {"id": "horarios",    "label": "Horarios"},
+    "team":         {"id": "equipo",      "label": "Equipo"},
+    "testimonials": {"id": "testimonios", "label": "Testimonios"},
+    "faq":          {"id": "faq",         "label": "FAQ"},
+    "location":     {"id": "ubicacion",   "label": "Ubicación"},
+    "contact":      {"id": "contacto",    "label": "Contacto"},
+    "footer":       {"id": null,          "label": null}
+  },
+  "section_component_map": [
+    {
+      "keywords": ["faq", "pregunta frecuente", "preguntas frecuentes", "dudas frecuentes", "ayuda"],
+      "type": "faq",
+      "default_variant": "faq_accordion"
+    },
+    {
+      "keywords": ["hero", "principal", "bienvenid", "inicio", "llamada a la accion", "llamada a la acción"],
+      "type": "hero",
+      "default_variant": "hero_split"
+    },
+    {
+      "keywords": ["servicio", "service", "área de práctica", "area de practica", "práctica", "practica",
+                   "especialidad", "qué hacemos", "que hacemos", "área legal", "area legal",
+                   "prestacion", "prestación"],
+      "type": "services",
+      "default_variant": "services_cards"
+    },
+    {
+      "keywords": ["beneficio", "ventaja", "por qué", "por que", "ofrecemos",
+                   "sobre", "nosotros", "estudio", "empresa", "quiénes", "quienes",
+                   "oferta", "solución", "solucion", "area", "área", "lo que hacemos"],
+      "type": "benefits",
+      "default_variant": "benefits_cards"
+    },
+    {
+      "keywords": ["plan", "precio", "tarifa", "membresía", "membresia", "suscripción",
+                   "paquete", "propuesta", "honorario", "costo", "arancel"],
+      "type": "pricing",
+      "default_variant": "pricing_cards"
+    },
+    {
+      "keywords": ["horario", "schedule", "días", "dias", "clases", "agenda", "turno"],
+      "type": "schedule",
+      "default_variant": "schedule_table"
+    },
+    {
+      "keywords": ["profesor", "equipo", "staff", "instructor", "docente",
+                   "team", "abogado", "profesional", "socio", "integrante",
+                   "miembro", "colaborador", "quién es", "quien es"],
+      "type": "team",
+      "default_variant": "team_cards"
+    },
+    {
+      "keywords": ["testimonio", "opinión", "opinion", "reseña", "resena",
+                   "cliente", "caso", "resultado", "logro", "review"],
+      "type": "testimonials",
+      "default_variant": "testimonials_cards"
+    },
+    {
+      "keywords": ["ubicación", "ubicacion", "mapa", "dirección", "direccion",
+                   "donde", "encontrar", "llegar", "oficina", "sede", "local"],
+      "type": "location",
+      "default_variant": "location_map"
+    },
+    {
+      "keywords": ["contacto", "contact", "whatsapp", "mensaje", "escribi",
+                   "consulta", "formulario", "cita", "asesor", "reserva"],
+      "type": "contact",
+      "default_variant": "contact_form"
+    }
+  ],
+  "hero_stats": [
+    {
+      "keywords": ["gimnasio", "fitness", "crossfit", "deporte", "box"],
+      "stats": [
+        {"value": "500+", "label": "Socios activos"},
+        {"value": "10+",  "label": "Años de experiencia"},
+        {"value": "20+",  "label": "Clases semanales"}
+      ]
+    },
+    {
+      "keywords": ["abogado", "juridico", "jurídico", "legal", "notario", "escribano"],
+      "stats": [
+        {"value": "15+",  "label": "Años de experiencia"},
+        {"value": "500+", "label": "Casos resueltos"},
+        {"value": "100%", "label": "Compromiso"}
+      ]
+    },
+    {
+      "keywords": ["medico", "médico", "clinica", "clínica", "salud"],
+      "stats": [
+        {"value": "1000+", "label": "Pacientes atendidos"},
+        {"value": "10+",   "label": "Años de trayectoria"},
+        {"value": "5★",    "label": "Calificación promedio"}
+      ]
+    }
+  ]
+}

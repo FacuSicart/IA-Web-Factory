@@ -1,0 +1,13 @@
+<footer class="footer" id="footer">
+  <div class="container footer__inner">
+    <span class="footer__brand">{{ data.site_title | default('Mi Sitio') }}</span>
+    <p class="footer__copy">© <span id="footerYear"></span> {{ data.site_title | default('Mi Sitio') }}. Todos los derechos reservados.</p>
+    {% if data.links %}
+    <nav class="footer__links">
+      {% for link in data.links %}
+      <a href="{{ link.href }}">{{ link.text }}</a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+  </div>
+</footer>

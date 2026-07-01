@@ -1,0 +1,7 @@
+{
+  "name": "corporate_clean",
+  "display_name": "Corporate Clean",
+  "description": "Tema corporativo profesional y confiable",
+  "google_fonts": "Poppins:wght@400;500;600;700|Roboto:wght@300;400;500",
+  "recommended_for": ["empresa", "legal", "finanzas", "inmobiliaria"]
+}

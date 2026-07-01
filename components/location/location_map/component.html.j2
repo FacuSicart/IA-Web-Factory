@@ -1,0 +1,36 @@
+<section class="location section" id="{{ section_id | default('ubicacion') }}">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-accent">{{ data.headline | default('¿Dónde estamos?') }}</h2>
+      {% if data.body %}<p>{{ data.body }}</p>{% endif %}
+    </div>
+    <div class="location__inner">
+      <div class="location__info">
+        {% if data.address %}
+        <div class="location__item">
+          <span class="location__icon">📍</span>
+          <div><strong>Dirección</strong><p>{{ data.address }}</p></div>
+        </div>
+        {% endif %}
+        {% for hour in data.hours %}
+        <div class="location__item">
+          <span class="location__icon">🕐</span>
+          <div><p>{{ hour }}</p></div>
+        </div>
+        {% endfor %}
+        {% if data.cta_text %}
+        <a href="{{ data.cta_link }}" target="_blank" class="btn btn-outline" style="margin-top:1rem;">{{ data.cta_text }}</a>
+        {% endif %}
+      </div>
+      {% if data.map_query %}
+      <div class="location__map">
+        <iframe
+          src="https://maps.google.com/maps?q={{ data.map_query | urlencode }}&output=embed&z=15"
+          width="100%" height="400" style="border:0;" allowfullscreen loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mapa de ubicación"></iframe>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

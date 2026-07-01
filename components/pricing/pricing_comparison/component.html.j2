@@ -1,0 +1,23 @@
+<section class="pricing-comparison section" id="{{ section_id | default('planes') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="pricing-comparison__grid">
+      {% for plan in data['items'] %}
+      <div class="pricing-comparison__card {% if plan.get('featured') %}pricing-comparison__card--featured{% endif %} reveal reveal--delay-{{ loop.index }}">
+        <div class="pricing-comparison__header">
+          <div class="pricing-comparison__name">{{ plan['name'] }}</div>
+          <div class="pricing-comparison__price">{{ plan.get('price', '') }}<span>{% if plan.get('period') %}/{{ plan['period'] }}{% endif %}</span></div>
+        </div>
+        <ul class="pricing-comparison__features">
+          {% for feat in plan.get('features', []) %}
+          <li><span>✓</span> {{ feat }}</li>
+          {% endfor %}
+        </ul>
+        <a href="#contacto" class="btn btn--primary btn--full">{{ plan.get('cta_label', 'Elegir plan') }}</a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

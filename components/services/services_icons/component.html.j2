@@ -1,0 +1,18 @@
+<section class="services-icons section" id="{{ section_id | default('servicios') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="services-icons__grid">
+      {% for item in data['items'] %}
+      <div class="services-icons__item reveal reveal--delay-{{ loop.index }}">
+        <div class="card__icon">{{ item.get('icon', '◆') }}</div>
+        <div>
+          <h3 class="services-icons__title">{{ item['title'] }}</h3>
+          <p class="services-icons__desc">{{ item['description'] }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

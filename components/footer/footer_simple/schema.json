@@ -1,0 +1,1 @@
+{"component": "footer_simple", "type": "footer", "fields": {"site_title": {"type": "string"}, "links": {"type": "array", "items": {"text": "string", "href": "string"}}}}

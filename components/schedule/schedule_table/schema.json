@@ -1,0 +1,1 @@
+{"component": "schedule_table", "type": "schedule", "fields": {"headline": {"type": "string"}, "body": {"type": "string"}, "col_day": {"type": "string"}, "col_hours": {"type": "string"}, "rows": {"type": "array", "items": {"day": "string", "hours": "string"}}}}

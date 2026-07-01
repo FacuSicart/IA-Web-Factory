@@ -1,0 +1,12 @@
+{
+  "business_name": "FitZone Studio",
+  "industry": "fitness",
+  "location": "Palermo, Buenos Aires",
+  "site_type": "one_page",
+  "main_goal": "Captar nuevos socios mostrando planes, equipamiento y clases grupales",
+  "desired_style": "Energético, dinámico y moderno",
+  "requested_sections": ["hero", "beneficios", "planes", "horarios", "equipo", "testimonios", "contacto"],
+  "requested_features": ["boton_whatsapp", "galeria", "formulario_contacto"],
+  "available_assets": {"logo": true, "texts": false, "images": true},
+  "missing_info": ["Número de WhatsApp", "Lista de precios definitivos"]
+}

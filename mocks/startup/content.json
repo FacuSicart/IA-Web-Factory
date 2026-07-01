@@ -1,0 +1,82 @@
+{
+  "site_title": "DataFlow SaaS | Automatizá tus datos, escalá tu negocio",
+  "meta_description": "DataFlow conecta, transforma y visualiza tus datos empresariales en tiempo real. Sin código. Sin complicaciones.",
+  "whatsapp_number": null,
+  "address": null,
+  "phone": null,
+  "email": "hola@dataflow.io",
+  "instagram": null,
+  "facebook": null,
+  "linkedin": "https://linkedin.com/company/dataflow-saas",
+  "google_maps": null,
+  "website": "https://dataflow.io",
+  "sections": [
+    {
+      "section_name": "hero",
+      "headline": "Automatizá tus datos, escalá tu negocio",
+      "body": "DataFlow conecta todas tus fuentes de datos, las transforma automáticamente y las visualiza en dashboards en tiempo real. Sin código. Sin complicaciones.",
+      "cta_text": "Empezar gratis",
+      "cta_link": "#contacto",
+      "items": []
+    },
+    {
+      "section_name": "features",
+      "headline": "Todo lo que necesitás en una plataforma",
+      "body": "DataFlow reemplaza decenas de herramientas aisladas con una plataforma unificada.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Integraciones nativas — conectá más de 200 fuentes de datos con un clic",
+        "Transformación automática — procesá datos sin escribir SQL",
+        "Dashboards en tiempo real — visualizá métricas clave al instante",
+        "Alertas inteligentes — notificaciones cuando algo cambia",
+        "Colaboración en equipo — compartí reportes con todo el equipo",
+        "Seguridad enterprise — cifrado end-to-end y compliance SOC2"
+      ]
+    },
+    {
+      "section_name": "como_funciona",
+      "headline": "Cómo funciona",
+      "body": "En 3 pasos tenés tus datos bajo control.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "1. Conectá — Elegí tus fuentes: CRM, ERP, bases de datos, APIs",
+        "2. Configurá — Definí transformaciones y reglas sin código",
+        "3. Visualizá — Accedé a dashboards en tiempo real desde cualquier dispositivo"
+      ]
+    },
+    {
+      "section_name": "precios",
+      "headline": "Planes simples y transparentes",
+      "body": "Sin contratos anuales. Cancelá en cualquier momento.",
+      "cta_text": "Empezar gratis",
+      "cta_link": "#contacto",
+      "items": [
+        "Starter — 1 usuario, 5 conexiones — Gratis para siempre",
+        "Pro — 10 usuarios, conexiones ilimitadas, alertas avanzadas — USD 49/mes",
+        "Enterprise — Usuarios ilimitados, SLA garantizado, soporte dedicado — A consultar"
+      ]
+    },
+    {
+      "section_name": "testimonios",
+      "headline": "Empresas que ya confían en DataFlow",
+      "body": null,
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "DataFlow nos ahorró 20 horas semanales de trabajo manual. — Diego R., COO de TechBridge",
+        "Implementamos DataFlow en 2 días y ya teníamos dashboards. — Laura M., CFO de Retailers SA",
+        "La mejor inversión para escalar nuestro equipo de datos. — Martín P., CTO de GrowthLab"
+      ]
+    },
+    {
+      "section_name": "contacto",
+      "headline": "¿Listo para empezar?",
+      "body": "Solicitá una demo gratuita de 30 minutos y te mostramos cómo DataFlow transforma tus datos.",
+      "cta_text": "Solicitar demo",
+      "cta_link": "#contacto",
+      "items": []
+    }
+  ]
+}

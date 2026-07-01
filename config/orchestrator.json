@@ -1,0 +1,7 @@
+{
+  "stop_on_error": true,
+  "max_retries": 0,
+  "retry_agents": [],
+  "log_level": "INFO",
+  "write_pipeline_result_on_failure": true
+}

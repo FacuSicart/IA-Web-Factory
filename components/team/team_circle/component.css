@@ -1,0 +1,4 @@
+.team-circle__row { display: flex; gap: var(--ds-space-12); flex-wrap: wrap; justify-content: center; }
+.team-circle__item { text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--ds-space-3); }
+.team-circle__name { font-weight: var(--ds-font-bold); color: var(--ds-color-heading); }
+.team-circle__role { font-size: var(--ds-text-sm); color: var(--ds-color-accent); }

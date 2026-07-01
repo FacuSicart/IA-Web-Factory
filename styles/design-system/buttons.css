@@ -1,0 +1,91 @@
+/* Button system */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-2);
+  padding: 0.75em 1.75em;
+  border-radius: var(--radius-btn, var(--ds-radius-md));
+  font-family: var(--font-body);
+  font-size: var(--ds-text-base);
+  font-weight: var(--ds-font-semibold);
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  border: 2px solid transparent;
+  text-decoration: none;
+  transition: var(--ds-transition-base);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Primary */
+.btn--primary {
+  background: var(--ds-color-accent);
+  color: var(--btn-text, #fff);
+  border-color: var(--ds-color-accent);
+}
+.btn--primary:hover {
+  background: var(--ds-color-accent-hover);
+  border-color: var(--ds-color-accent-hover);
+  box-shadow: var(--ds-shadow-accent);
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+/* Secondary (outline) */
+.btn--secondary {
+  background: transparent;
+  color: var(--ds-color-accent);
+  border-color: var(--ds-color-accent);
+}
+.btn--secondary:hover {
+  background: var(--ds-color-accent);
+  color: var(--btn-text, #fff);
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
+/* Ghost */
+.btn--ghost {
+  background: transparent;
+  color: var(--ds-color-text);
+  border-color: var(--ds-color-border);
+}
+.btn--ghost:hover {
+  background: var(--ds-color-surface);
+  transform: translateY(-1px);
+  opacity: 1;
+}
+
+/* Surface (card-style) */
+.btn--surface {
+  background: var(--ds-color-surface);
+  color: var(--ds-color-text);
+  border-color: var(--ds-color-border);
+}
+.btn--surface:hover {
+  background: var(--ds-color-surface-alt);
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
+/* Sizes */
+.btn--sm  { padding: 0.5em 1.25em; font-size: var(--ds-text-sm); }
+.btn--lg  { padding: 1em 2.25em; font-size: var(--ds-text-lg); }
+.btn--xl  { padding: 1.125em 2.75em; font-size: var(--ds-text-xl); }
+.btn--full { width: 100%; }
+
+/* Icon button */
+.btn--icon {
+  padding: 0.75em;
+  border-radius: var(--ds-radius-full);
+}
+
+/* Disabled */
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+}

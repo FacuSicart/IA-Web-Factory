@@ -1,0 +1,19 @@
+<section class="benefits-grid section" id="{{ section_id | default('beneficios') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+      {% if data.get('subtitle') %}<p class="section-header__subtitle reveal reveal--delay-1">{{ data['subtitle'] }}</p>{% endif %}
+    </header>
+    <div class="benefits-grid__grid">
+      {% for item in data['items'] %}
+      <div class="benefits-grid__item reveal reveal--delay-{{ loop.index }}">
+        <div class="benefits-grid__icon">{{ loop.index }}</div>
+        <div>
+          <h3 class="benefits-grid__title">{{ item['title'] }}</h3>
+          <p class="benefits-grid__desc">{{ item['description'] }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

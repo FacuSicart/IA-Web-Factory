@@ -1,0 +1,13 @@
+<section class="hero-fullscreen" id="{{ section_id | default('hero') }}">
+  {% if data.hero_image_url %}
+  <img src="{{ data.hero_image_url }}" alt="{{ data.image_alt | default(data.headline | default('Imagen principal')) }}" class="hero-fullscreen__image">
+  {% endif %}
+  <div class="hero-fullscreen__overlay"></div>
+  <div class="hero-fullscreen__content container">
+    <span class="badge reveal">{{ data.get('badge', 'Comenzá hoy') }}</span>
+    <h1 class="hero-fullscreen__title reveal reveal--delay-1">{{ data['headline'] }}</h1>
+    <p class="hero-fullscreen__sub reveal reveal--delay-2">{{ data['subheadline'] }}</p>
+    <a href="{{ data.get('cta_link', '#contacto') }}" class="btn btn--primary btn--xl reveal reveal--delay-3">{{ data.get('cta_primary', 'Empezar ahora') }}</a>
+  </div>
+  <div class="hero-fullscreen__scroll-indicator"></div>
+</section>

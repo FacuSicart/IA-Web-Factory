@@ -1,0 +1,70 @@
+{
+  "site_title": "Estudio Martínez & Asociados | Derecho Corporativo y Civil",
+  "meta_description": "Estudio jurídico especializado en derecho corporativo, civil y laboral en Buenos Aires. Más de 20 años de trayectoria. Consultá con nuestros especialistas.",
+  "whatsapp_number": null,
+  "address": "Av. Corrientes 1250 Piso 8, Microcentro, Buenos Aires",
+  "phone": null,
+  "email": "consultas@martinezasociados.com.ar",
+  "instagram": null,
+  "facebook": null,
+  "linkedin": "https://linkedin.com/company/martinezasociados",
+  "google_maps": null,
+  "website": null,
+  "sections": [
+    {
+      "section_name": "hero",
+      "headline": "Soluciones legales con respaldo y experiencia",
+      "body": "Más de 20 años asesorando empresas y particulares en Argentina. En Martínez & Asociados cada caso recibe atención personalizada y estrategia jurídica de primer nivel.",
+      "cta_text": "Solicitar consulta",
+      "cta_link": "#contacto",
+      "items": []
+    },
+    {
+      "section_name": "servicios",
+      "headline": "Áreas de práctica",
+      "body": "Ofrecemos asesoramiento jurídico integral en las principales ramas del derecho.",
+      "cta_text": "Consultar",
+      "cta_link": "#contacto",
+      "items": [
+        "Derecho Corporativo — constitución de sociedades, contratos comerciales y due diligence",
+        "Derecho Laboral — conflictos laborales, negociación colectiva y desvinculaciones",
+        "Derecho Civil — sucesiones, contratos civiles y propiedad horizontal",
+        "Derecho Penal Económico — fraudes, lavado de activos y delitos fiscales",
+        "Derecho Inmobiliario — compraventas, locaciones y fideicomisos"
+      ]
+    },
+    {
+      "section_name": "nosotros",
+      "headline": "Quiénes somos",
+      "body": "Fundado en 2004, Martínez & Asociados reúne a un equipo de abogados especializados comprometidos con la excelencia jurídica.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Dr. Alejandro Martínez — Socio fundador, especialista en derecho corporativo",
+        "Dra. Sofía Vergara — Derecho laboral y litigios",
+        "Dr. Lucas Pereyra — Derecho penal económico"
+      ]
+    },
+    {
+      "section_name": "faq",
+      "headline": "Preguntas frecuentes",
+      "body": null,
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "¿Cómo es la primera consulta? — Gratuita y confidencial, presencial o por videollamada.",
+        "¿Trabajan con empresas y particulares? — Sí, atendemos ambos perfiles en todas las áreas.",
+        "¿Cuánto demora una consulta inicial? — Aproximadamente 45 minutos para evaluar el caso.",
+        "¿Tienen servicio de urgencia? — Sí, para situaciones que requieren atención inmediata."
+      ]
+    },
+    {
+      "section_name": "contacto",
+      "headline": "Solicitá tu consulta",
+      "body": "Nos comunicamos en menos de 24 horas hábiles. Primera consulta sin cargo.",
+      "cta_text": "Enviar consulta",
+      "cta_link": "#contacto",
+      "items": []
+    }
+  ]
+}

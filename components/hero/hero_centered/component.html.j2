@@ -1,0 +1,10 @@
+<section class="hero-centered" id="hero">
+  <div class="hero-centered__bg"></div>
+  <div class="container hero-centered__inner">
+    <h1 class="hero-centered__headline">{{ data.headline | default('Bienvenidos') }}</h1>
+    {% if data.body %}<p class="hero-centered__body">{{ data.body }}</p>{% endif %}
+    {% if data.cta_text %}
+    <a href="{{ data.cta_link | default('#contacto') }}" class="btn btn-primary btn-lg">{{ data.cta_text }}</a>
+    {% endif %}
+  </div>
+</section>

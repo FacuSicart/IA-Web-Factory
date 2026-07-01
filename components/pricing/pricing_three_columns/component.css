@@ -1,0 +1,7 @@
+.pricing-three__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ds-space-6); }
+.pricing-three__card { background: var(--ds-color-surface); border: 1px solid var(--ds-color-border); border-radius: var(--radius-card, var(--ds-radius-lg)); padding: var(--ds-space-8); text-align: center; transition: var(--ds-transition-base); }
+.pricing-three__card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card-hover, var(--ds-shadow-lg)); }
+.pricing-three__name { font-weight: var(--ds-font-bold); margin-bottom: var(--ds-space-4); color: var(--ds-color-text-muted); text-transform: uppercase; font-size: var(--ds-text-sm); letter-spacing: 0.1em; }
+.pricing-three__price { font-size: var(--ds-text-4xl); font-weight: var(--ds-font-black); color: var(--ds-color-heading); font-family: var(--font-heading); margin-bottom: var(--ds-space-6); }
+.pricing-three__features { list-style: none; padding: 0; margin: 0 0 var(--ds-space-8); text-align: left; display: flex; flex-direction: column; gap: var(--ds-space-3); font-size: var(--ds-text-sm); color: var(--ds-color-text-muted); }
+@media (max-width: 768px) { .pricing-three__grid { grid-template-columns: 1fr; } }

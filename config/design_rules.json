@@ -1,0 +1,23 @@
+{
+  "layout": {
+    "max_width": "1200px",
+    "alternate_backgrounds": true,
+    "navbar_height_px": 72
+  },
+  "sections": {
+    "max_hero": 1,
+    "required_sections": ["navbar", "hero", "contact", "footer"],
+    "allow_component_duplicates": false
+  },
+  "components": {
+    "placeholder_patterns": ["lorem ipsum", "[texto]", "[nombre]", "placeholder", "example.com", "tu nombre", "tu email"]
+  },
+  "links": {
+    "one_page_internal_only": true,
+    "forbidden_patterns": ["href=\"\"", "href=\"#\""]
+  },
+  "images": {
+    "use_placeholder_when_missing": true,
+    "placeholder_path": "assets/placeholder.svg"
+  }
+}

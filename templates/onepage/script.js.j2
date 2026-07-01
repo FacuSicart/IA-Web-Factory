@@ -1,0 +1,48 @@
+// Footer year
+document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+// Navbar scroll behavior
+const navbar = document.getElementById('navbar');
+let lastScrollY = window.scrollY;
+window.addEventListener('scroll', () => {
+  const currentY = window.scrollY;
+  if (currentY > lastScrollY && currentY > 80) {
+    navbar.classList.add('navbar--hidden');
+  } else {
+    navbar.classList.remove('navbar--hidden');
+  }
+  lastScrollY = currentY;
+});
+
+// Active nav link on scroll
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-link');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + entry.target.id) {
+          link.classList.add('active');
+        }
+      });
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+sections.forEach(s => observer.observe(s));
+
+// Mobile nav toggle
+const toggle = document.getElementById('navToggle');
+const navLinksEl = document.getElementById('navLinks');
+if (toggle && navLinksEl) {
+  toggle.addEventListener('click', () => navLinksEl.classList.toggle('open'));
+  navLinksEl.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => navLinksEl.classList.remove('open'));
+  });
+}
+
+// WhatsApp float pulse
+const waFloat = document.getElementById('whatsappFloat');
+if (waFloat) {
+  setTimeout(() => waFloat.classList.add('pulse'), 3000);
+}

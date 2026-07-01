@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assets Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["logo", "favicon", "hero", "gallery", "team", "other", "all"],
+  "properties": {
+    "logo": { "type": "string" },
+    "favicon": { "type": "string" },
+    "hero": { "type": "string" },
+    "gallery": { "type": "array", "items": { "type": "string" } },
+    "team": { "type": "array", "items": { "type": "string" } },
+    "other": { "type": "array", "items": { "type": "string" } },
+    "all": { "type": "array", "items": { "type": "string" } },
+    "logo_metadata": {
+      "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/asset_metadata" }]
+    },
+    "favicon_metadata": {
+      "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/asset_metadata" }]
+    },
+    "hero_metadata": {
+      "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/asset_metadata" }]
+    },
+    "gallery_metadata": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/asset_metadata" }
+    },
+    "team_metadata": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/asset_metadata" }
+    }
+  },
+  "$defs": {
+    "asset_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "subject", "style", "confidence"],
+      "properties": {
+        "source": { "type": "string", "enum": ["filename_inference"] },
+        "subject": { "type": "string" },
+        "style": { "type": "string" },
+        "mood": { "oneOf": [{ "type": "string" }, { "type": "null" }] },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    }
+  }
+}

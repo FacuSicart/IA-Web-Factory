@@ -1,0 +1,22 @@
+<section class="testimonials-slider section" id="{{ section_id | default('testimonios') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="testimonials-slider__track">
+      {% for item in data['items'] %}
+      <div class="testimonials-slider__slide">
+        <div class="stars testimonials-slider__stars"></div>
+        <p class="testimonials-slider__text">"{{ item['text'] }}"</p>
+        <div class="testimonials-slider__author">
+          <div class="avatar">{{ item['author'][0] | upper }}</div>
+          <div>
+            <strong>{{ item['author'] }}</strong>
+            <span>{{ item.get('role', '') }}</span>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

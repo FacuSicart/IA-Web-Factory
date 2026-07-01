@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site Blueprint Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "site_type",
+    "navigation",
+    "pages",
+    "page_relationships",
+    "content_hierarchy",
+    "cta_strategy",
+    "content_distribution",
+    "future_sections",
+    "architecture_reasoning",
+    "warnings",
+    "open_questions"
+  ],
+  "properties": {
+    "site_type": { "type": "string" },
+    "navigation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "menu_style", "estimated_depth"],
+      "properties": {
+        "mode": { "type": "string", "enum": ["single_page", "multi_page"] },
+        "menu_style": { "type": "string" },
+        "estimated_depth": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/page" }
+    },
+    "page_relationships": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/page_relationship" }
+    },
+    "content_hierarchy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "secondary", "tertiary"],
+      "properties": {
+        "primary": { "type": "array", "items": { "type": "string" } },
+        "secondary": { "type": "array", "items": { "type": "string" } },
+        "tertiary": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "cta_strategy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["objective", "primary_cta", "secondary_ctas", "distribution"],
+      "properties": {
+        "objective": { "type": "string" },
+        "primary_cta": { "type": "string" },
+        "secondary_ctas": { "type": "array", "items": { "type": "string" } },
+        "distribution": { "type": "string" }
+      }
+    },
+    "content_distribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["home", "separate_pages", "shared_sections", "deferred"],
+      "properties": {
+        "home": { "type": "array", "items": { "type": "string" } },
+        "separate_pages": { "type": "array", "items": { "type": "string" } },
+        "shared_sections": { "type": "array", "items": { "type": "string" } },
+        "deferred": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "future_sections": { "type": "array", "items": { "type": "string" } },
+    "architecture_reasoning": { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "open_questions": { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "estimated_section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "funnel_stage", "visual_weight"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "funnel_stage": {
+          "type": "string",
+          "enum": ["awareness", "interest", "desire", "action", "trust", "supporting"]
+        },
+        "visual_weight": {
+          "type": "string",
+          "enum": ["primary", "secondary", "supporting"]
+        }
+      }
+    },
+    "page": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "title", "purpose", "goal", "priority", "estimated_sections", "future_components"],
+      "properties": {
+        "slug": { "type": "string" },
+        "title": { "type": "string" },
+        "purpose": { "type": "string" },
+        "goal": { "type": "string" },
+        "priority": { "type": "integer", "minimum": 1 },
+        "estimated_sections": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/estimated_section" }
+        },
+        "future_components": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "page_relationship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from_page", "to_page", "relationship", "reason"],
+      "properties": {
+        "from_page": { "type": "string" },
+        "to_page": { "type": "string" },
+        "relationship": { "type": "string" },
+        "reason": { "type": "string" }
+      }
+    }
+  }
+}

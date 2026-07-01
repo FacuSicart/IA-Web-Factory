@@ -1,0 +1,16 @@
+<footer class="footer-center" id="{{ section_id | default('footer') }}">
+  <div class="container">
+    <div class="footer-center__inner">
+      <a href="#hero" class="footer-center__brand">{{ data['brand'] }}</a>
+      {% if data.get('tagline') %}<p class="footer-center__tagline">{{ data['tagline'] }}</p>{% endif %}
+      <nav class="footer-center__nav">
+        {% for item in data.get('navigation_items', []) %}
+        <a href="{{ item['url'] }}">{{ item['label'] }}</a>
+        {% endfor %}
+      </nav>
+      <div class="footer-center__bottom">
+        <span>&copy; <span class="js-year">2025</span> {{ data['brand'] }}. Todos los derechos reservados.</span>
+      </div>
+    </div>
+  </div>
+</footer>

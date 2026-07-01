@@ -1,0 +1,4 @@
+.contact-simple { text-align: center; background: var(--ds-color-surface); }
+.contact-simple__title { margin-bottom: var(--ds-space-5); }
+.contact-simple__sub { color: var(--ds-color-text-muted); font-size: var(--ds-text-lg); margin-bottom: var(--ds-space-8); margin-inline: auto; }
+.contact-simple__ctas { display: flex; gap: var(--ds-space-4); justify-content: center; flex-wrap: wrap; }

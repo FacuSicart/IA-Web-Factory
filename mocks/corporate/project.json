@@ -1,0 +1,12 @@
+{
+  "business_name": "Consult Pro Grupo Empresarial",
+  "industry": "corporate",
+  "location": "Puerto Madero, Buenos Aires",
+  "site_type": "one_page",
+  "main_goal": "Posicionar a la empresa y generar contactos de potenciales clientes B2B",
+  "desired_style": "Corporativo, serio y confiable",
+  "requested_sections": ["hero", "servicios", "nosotros", "clientes", "contacto"],
+  "requested_features": ["formulario_contacto", "linkedin", "descarga_brochure"],
+  "available_assets": {"logo": true, "texts": false, "images": false},
+  "missing_info": ["Clientes de referencia autorizados", "Teléfono corporativo"]
+}

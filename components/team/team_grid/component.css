@@ -1,0 +1,6 @@
+.team-grid__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--ds-space-8); }
+.team-grid__card { text-align: center; }
+.team-grid__avatar { margin: 0 auto var(--ds-space-5); }
+.team-grid__name { display: block; font-weight: var(--ds-font-bold); color: var(--ds-color-heading); margin-bottom: var(--ds-space-1); }
+.team-grid__role { display: block; font-size: var(--ds-text-sm); color: var(--ds-color-accent); margin-bottom: var(--ds-space-3); }
+.team-grid__bio { font-size: var(--ds-text-sm); color: var(--ds-color-text-muted); line-height: 1.65; }

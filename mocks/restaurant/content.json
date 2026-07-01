@@ -1,0 +1,77 @@
+{
+  "site_title": "La Cantina del Chef | Cocina de autor en San Telmo",
+  "meta_description": "La Cantina del Chef en San Telmo. Cocina de autor, ambiente íntimo y los mejores ingredientes de estación. Reservá tu mesa.",
+  "whatsapp_number": null,
+  "address": "Defensa 1200, San Telmo, Buenos Aires",
+  "phone": null,
+  "email": "reservas@lacantinadelchef.com",
+  "instagram": "https://instagram.com/lacantinadelchef",
+  "facebook": null,
+  "linkedin": null,
+  "google_maps": null,
+  "website": null,
+  "sections": [
+    {
+      "section_name": "hero",
+      "headline": "Cocina de autor con alma porteña",
+      "body": "Cada plato cuenta una historia. En La Cantina del Chef celebramos los ingredientes de estación, la tradición y la creatividad. Bienvenido a San Telmo.",
+      "cta_text": "Reservar mesa",
+      "cta_link": "#reservas",
+      "items": []
+    },
+    {
+      "section_name": "nosotros",
+      "headline": "Nuestra historia",
+      "body": "Fundada en 2018, La Cantina del Chef nació del sueño del Chef Marcelo Ríos de crear un espacio donde la gastronomía argentina se encuentre con las técnicas contemporáneas. Cada plato es un homenaje a los productores locales y a la identidad culinaria porteña.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Chef Marcelo Ríos — 15 años de experiencia internacional",
+        "Ingredientes 100% locales y de temporada",
+        "Carta que cambia cada estación"
+      ]
+    },
+    {
+      "section_name": "menu",
+      "headline": "Menú de temporada",
+      "body": "Platos diseñados para sorprender, con ingredientes frescos y técnicas que respetan el producto.",
+      "cta_text": "Ver menú completo",
+      "cta_link": "#reservas",
+      "items": [
+        "Risotto de hongos del bosque con trufa negra y parmesano",
+        "Cordero patagónico braseado con chimichurri de hierbas frescas",
+        "Tartare de salmón con aguacate, yuzu y crujiente de pan brioche",
+        "Tabla de quesos artesanales con miel de flores nativas",
+        "Volcán de chocolate negro 70% con helado de vainilla"
+      ]
+    },
+    {
+      "section_name": "galeria",
+      "headline": "Galería",
+      "body": "Un vistazo a nuestra propuesta gastronómica y nuestro espacio.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": []
+    },
+    {
+      "section_name": "reservas",
+      "headline": "Reservá tu mesa",
+      "body": "Para asegurar tu lugar contactanos por WhatsApp o al email. Atendemos de martes a domingo.",
+      "cta_text": "Reservar por WhatsApp",
+      "cta_link": "#contacto",
+      "items": []
+    },
+    {
+      "section_name": "ubicacion",
+      "headline": "¿Dónde encontrarnos?",
+      "body": "Estamos en el corazón de San Telmo, a pasos de la Plaza Dorrego.",
+      "cta_text": "Cómo llegar",
+      "cta_link": "https://maps.google.com/?q=Defensa+1200+San+Telmo+Buenos+Aires",
+      "items": [
+        "Defensa 1200, San Telmo, Buenos Aires",
+        "Martes a Domingo: 12:00 - 24:00",
+        "Reservas: reservas@lacantinadelchef.com"
+      ]
+    }
+  ]
+}

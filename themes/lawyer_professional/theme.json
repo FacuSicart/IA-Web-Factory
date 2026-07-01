@@ -1,0 +1,7 @@
+{
+  "name": "lawyer_professional",
+  "display_name": "Lawyer Professional",
+  "description": "Dark authoritative theme for law firms. Gold accent on near-black. Playfair Display serif headings.",
+  "google_fonts": "Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@400;500;600",
+  "recommended_for": ["abogado", "abogada", "estudio juridico", "estudio legal", "juridico", "legal", "notario", "escribano"]
+}

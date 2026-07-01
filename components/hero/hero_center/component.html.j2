@@ -1,0 +1,15 @@
+<section class="hero-center section" id="{{ section_id | default('hero') }}">
+  <div class="container">
+    <div class="hero-center__content">
+      {% if data.get('badge') %}
+      <span class="badge hero-center__badge reveal">{{ data['badge'] }}</span>
+      {% endif %}
+      <h1 class="hero-center__title reveal reveal--delay-1">{{ data['headline'] }}</h1>
+      <p class="hero-center__sub reveal reveal--delay-2">{{ data['subheadline'] }}</p>
+      <div class="hero-center__ctas reveal reveal--delay-3">
+        <a href="{{ data.get('cta_link', '#contacto') }}" class="btn btn--primary btn--lg">{{ data.get('cta_primary', 'Contactar') }}</a>
+        <a href="{{ data.get('cta_secondary_link', '#servicios') }}" class="btn btn--secondary btn--lg">{{ data.get('cta_secondary', 'Ver servicios') }}</a>
+      </div>
+    </div>
+  </div>
+</section>

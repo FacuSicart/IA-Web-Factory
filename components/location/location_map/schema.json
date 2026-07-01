@@ -1,0 +1,1 @@
+{"component": "location_map", "type": "location", "fields": {"headline": {"type": "string"}, "body": {"type": "string"}, "address": {"type": "string"}, "map_query": {"type": "string"}, "hours": {"type": "array", "items": "string"}, "cta_text": {"type": "string"}, "cta_link": {"type": "string"}}}

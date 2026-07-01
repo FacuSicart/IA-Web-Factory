@@ -1,0 +1,158 @@
+name: html_onepage_pipeline
+version: "1.0"
+
+# Declarative definition of the 12-step HTML one-page generation pipeline.
+# - enabled: set to false to skip a step without removing it.
+# - depends_on: step IDs that must complete before this step executes.
+# - requires: artifact files that must exist before the agent runs (pre-check).
+# - produces: artifact files to validate with JSON Schema after the agent runs.
+
+steps:
+  - id: brief_translator
+    agent: BriefTranslatorAgent
+    enabled: true
+    depends_on: []
+    requires: []
+    produces:
+      - project.json
+
+  - id: business_profile
+    agent: BusinessProfileAgent
+    enabled: true
+    depends_on:
+      - brief_translator
+    requires:
+      - project.json
+    produces:
+      - business_profile.json
+
+  - id: assets
+    agent: AssetsAgent
+    enabled: true
+    depends_on: []
+    requires: []
+    produces:
+      - assets.json
+
+  - id: solution_architect
+    agent: SolutionArchitectAgent
+    enabled: true
+    depends_on:
+      - business_profile
+      - assets
+    requires:
+      - project.json
+      - business_profile.json
+      - assets.json
+    produces:
+      - solution_profile.json
+
+  - id: site_blueprint
+    agent: SiteBlueprintAgent
+    enabled: true
+    depends_on:
+      - solution_architect
+    requires:
+      - project.json
+      - business_profile.json
+      - assets.json
+      - solution_profile.json
+    produces:
+      - site_blueprint.json
+
+  - id: functional_analyst
+    agent: FunctionalAnalystAgent
+    enabled: true
+    depends_on:
+      - site_blueprint
+    requires:
+      - project.json
+    produces:
+      - functional_spec.json
+
+  - id: ux_structure
+    agent: UXStructureAgent
+    enabled: true
+    depends_on:
+      - functional_analyst
+    requires:
+      - functional_spec.json
+    produces:
+      - layout.json
+
+  - id: branding
+    agent: BrandingAgent
+    enabled: true
+    depends_on:
+      - business_profile
+      - assets
+    requires:
+      - project.json
+      - business_profile.json
+      - assets.json
+    produces:
+      - branding.json
+
+  - id: copy
+    agent: CopyAgent
+    enabled: true
+    depends_on:
+      - ux_structure
+      - business_profile
+    requires:
+      - project.json
+      - functional_spec.json
+      - layout.json
+      - business_profile.json
+    produces:
+      - content.json
+
+  - id: page_spec
+    agent: PageSpecAgent
+    enabled: true
+    depends_on:
+      - copy
+      - branding
+      - assets
+    requires:
+      - project.json
+      - content.json
+      - business_profile.json
+      - assets.json
+    produces:
+      - page_spec.json
+
+  - id: art_director
+    agent: ArtDirectorAgent
+    enabled: true
+    depends_on:
+      - page_spec
+    requires:
+      - page_spec.json
+      - content.json
+      - layout.json
+      - branding.json
+    produces:
+      - art_direction.json
+
+  - id: frontend_builder
+    agent: FrontendBuilderAgent
+    enabled: true
+    depends_on:
+      - art_director
+    requires:
+      - page_spec.json
+      - content.json
+    produces: []
+
+  - id: qa_agent
+    agent: QAAgent
+    enabled: true
+    depends_on:
+      - frontend_builder
+    requires:
+      - content.json
+      - layout.json
+      - page_spec.json
+    produces:
+      - qa_report.json

@@ -1,0 +1,99 @@
+/* Animation & transition utilities */
+
+/* Scroll-reveal: elements start hidden, JS adds .is-visible */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal--delay-1 { transition-delay: 0.1s; }
+.reveal--delay-2 { transition-delay: 0.2s; }
+.reveal--delay-3 { transition-delay: 0.3s; }
+.reveal--delay-4 { transition-delay: 0.4s; }
+.reveal--delay-5 { transition-delay: 0.5s; }
+
+/* Fade variants */
+.reveal--fade-up    { transform: translateY(32px); }
+.reveal--fade-left  { transform: translateX(-32px); }
+.reveal--fade-right { transform: translateX(32px); }
+.reveal--scale      { transform: scale(0.9); }
+
+/* Keyframe animations */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes ping {
+  75%, 100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* Animation utility classes */
+.animate-fade-in   { animation: fade-in 0.5s ease both; }
+.animate-slide-up  { animation: slide-up 0.55s ease both; }
+.animate-scale-in  { animation: scale-in 0.4s ease both; }
+.animate-float     { animation: float 3s ease-in-out infinite; }
+.animate-spin      { animation: spin 1s linear infinite; }
+
+/* Hover micro-interactions */
+.hover-lift {
+  transition: var(--ds-transition-base);
+}
+.hover-lift:hover { transform: translateY(-4px); }
+
+.hover-scale {
+  transition: var(--ds-transition-base);
+}
+.hover-scale:hover { transform: scale(1.03); }
+
+.hover-glow {
+  transition: var(--ds-transition-base);
+}
+.hover-glow:hover { box-shadow: var(--ds-shadow-accent); }
+
+/* Skeleton loading */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--ds-color-surface) 25%,
+    var(--ds-color-surface-alt) 50%,
+    var(--ds-color-surface) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--ds-radius-md);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .hover-lift, .hover-scale, .hover-glow { transition: none; }
+  .reveal { opacity: 1; transform: none; }
+  .animate-float, .animate-spin { animation: none; }
+  .skeleton { animation: none; }
+}

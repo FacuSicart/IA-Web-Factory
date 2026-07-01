@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Solution Profile Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "solution_type",
+    "recommended_solution_type",
+    "technical_recommendation",
+    "delivery_recommendation",
+    "fallback_builder",
+    "decision_source",
+    "support_level",
+    "supported_now",
+    "can_generate_preview",
+    "complexity",
+    "page_strategy",
+    "required_capabilities",
+    "architecture_reasoning",
+    "warnings",
+    "open_questions",
+    "future_builders"
+  ],
+  "properties": {
+    "solution_type": {
+      "type": "string",
+      "enum": ["one_page", "multi_page", "ecommerce", "booking", "membership", "institutional_site", "portfolio", "blog", "dashboard", "api", "unknown"]
+    },
+    "requested_solution_type": {
+      "type": ["string", "null"],
+      "enum": ["one_page", "multi_page", "institutional_site", "ecommerce", "booking", "membership", "portfolio", "blog", "dashboard", "api", "unknown", null]
+    },
+    "requested_platform": { "type": ["string", "null"] },
+    "requested_builder": { "type": ["string", "null"] },
+    "recommended_solution_type": { "type": "string" },
+    "technical_recommendation": { "$ref": "#/$defs/recommendation" },
+    "delivery_recommendation": { "$ref": "#/$defs/delivery_recommendation" },
+    "fallback_builder": { "type": "string" },
+    "decision_source": {
+      "type": "string",
+      "enum": ["client_explicit", "system_recommendation", "hybrid"]
+    },
+    "support_level": {
+      "type": "string",
+      "enum": ["native", "partial", "preview", "unsupported"]
+    },
+    "supported_now": { "type": "boolean" },
+    "can_generate_preview": { "type": "boolean" },
+    "complexity": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "enterprise"]
+    },
+    "page_strategy": {
+      "type": "object",
+      "required": ["mode", "estimated_pages"],
+      "additionalProperties": false,
+      "properties": {
+        "mode": { "type": "string", "enum": ["single_page", "multi_page"] },
+        "estimated_pages": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "required_capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cms", "authentication", "roles", "payments", "inventory",
+        "products", "orders", "booking", "blog",
+        "contact_form", "whatsapp", "maps", "analytics"
+      ],
+      "properties": {
+        "cms":            { "type": "boolean" },
+        "authentication": { "type": "boolean" },
+        "roles":          { "type": "boolean" },
+        "payments":       { "type": "boolean" },
+        "inventory":      { "type": "boolean" },
+        "products":       { "type": "boolean" },
+        "orders":         { "type": "boolean" },
+        "booking":        { "type": "boolean" },
+        "blog":           { "type": "boolean" },
+        "contact_form":   { "type": "boolean" },
+        "whatsapp":       { "type": "boolean" },
+        "maps":           { "type": "boolean" },
+        "analytics":      { "type": "boolean" }
+      }
+    },
+    "architecture_reasoning": { "type": "array", "items": { "type": "string" } },
+    "warnings":          { "type": "array", "items": { "type": "string" } },
+    "open_questions":    { "type": "array", "items": { "type": "string" } },
+    "future_builders":   { "type": "array", "items": { "type": "string" } }
+  },
+  "$defs": {
+    "recommendation": {
+      "type": "object",
+      "required": ["platform", "builder", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "platform": { "type": "string" },
+        "builder":  { "type": "string" },
+        "reason":   { "type": "string" }
+      }
+    },
+    "delivery_recommendation": {
+      "type": "object",
+      "required": ["builder", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "builder": { "type": "string" },
+        "reason":  { "type": "string" }
+      }
+    }
+  }
+}

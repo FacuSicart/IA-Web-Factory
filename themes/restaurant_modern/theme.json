@@ -1,0 +1,7 @@
+{
+  "name": "restaurant_modern",
+  "display_name": "Restaurant Modern",
+  "description": "Luxurious dark warm theme for restaurants and bars. Golden accent on deep brown-black.",
+  "google_fonts": "Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700",
+  "recommended_for": ["restaurant", "restaurante", "bar", "cafe", "cafeteria", "comida", "gastronomia", "bodega", "parrilla"]
+}

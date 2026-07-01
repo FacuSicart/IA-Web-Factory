@@ -1,0 +1,71 @@
+{
+  "site_title": "Consult Pro | Consultoría Estratégica para Empresas",
+  "meta_description": "Consult Pro Grupo Empresarial. Consultoría estratégica, organizacional y financiera. Más de 18 años de experiencia en Argentina y Latinoamérica.",
+  "whatsapp_number": null,
+  "address": "Alicia Moreau de Justo 1150, Puerto Madero, Buenos Aires",
+  "phone": null,
+  "email": "info@consultpro.com.ar",
+  "instagram": null,
+  "facebook": null,
+  "linkedin": "https://linkedin.com/company/consult-pro",
+  "google_maps": null,
+  "website": "https://consultpro.com.ar",
+  "sections": [
+    {
+      "section_name": "hero",
+      "headline": "Transformamos empresas. Creamos resultados.",
+      "body": "Consult Pro acompaña a organizaciones líderes en sus procesos de transformación estratégica, organizacional y digital. 18 años de experiencia. Más de 300 proyectos exitosos.",
+      "cta_text": "Hablar con un especialista",
+      "cta_link": "#contacto",
+      "items": []
+    },
+    {
+      "section_name": "servicios",
+      "headline": "Nuestros servicios",
+      "body": "Soluciones a medida para los desafíos más complejos de la organización moderna.",
+      "cta_text": "Solicitar propuesta",
+      "cta_link": "#contacto",
+      "items": [
+        "Estrategia Corporativa — planificación, expansión y posicionamiento competitivo",
+        "Transformación Organizacional — estructura, cultura y gestión del cambio",
+        "Consultoría Financiera — valoración, reestructuración y optimización de costos",
+        "Transformación Digital — adopción tecnológica y digitalización de procesos",
+        "Recursos Humanos — talento, liderazgo y diseño organizacional"
+      ]
+    },
+    {
+      "section_name": "nosotros",
+      "headline": "Quiénes somos",
+      "body": "Fundada en 2007, Consult Pro es una firma de consultoría de gestión con presencia en Argentina, Chile y Colombia. Nuestro equipo combina experiencia sectorial con metodologías probadas internacionalmente.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "18 años de trayectoria en consultoría de gestión",
+        "300+ proyectos exitosos en 12 industrias",
+        "Equipo de 45 consultores senior",
+        "Presencia en Argentina, Chile y Colombia"
+      ]
+    },
+    {
+      "section_name": "clientes",
+      "headline": "Industrias que asesoramos",
+      "body": "Hemos trabajado con organizaciones líderes en energía, banca, retail, salud y tecnología.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Sector energético — optimización de cadena de valor y eficiencia operativa",
+        "Sector bancario — transformación digital y mejora de experiencia cliente",
+        "Sector retail — expansión regional y reestructuración comercial",
+        "Sector salud — reorganización de redes y gestión del cambio"
+      ]
+    },
+    {
+      "section_name": "contacto",
+      "headline": "Trabajemos juntos",
+      "body": "Contanos el desafío de tu organización y agendamos una reunión sin cargo.",
+      "cta_text": "Contactar",
+      "cta_link": "#contacto",
+      "items": []
+    }
+  ]
+}

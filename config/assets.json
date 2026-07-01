@@ -1,0 +1,64 @@
+{
+  "input_dir": "input/assets",
+  "output_dir": "output/site/assets",
+  "allowed_extensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".gif",
+    ".svg",
+    ".ico"
+  ],
+  "image_extensions": [
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".gif",
+    ".svg"
+  ],
+  "favicon_extensions": [
+    ".ico",
+    ".png",
+    ".svg"
+  ],
+  "max_file_size_mb": 10,
+  "monitored_folders": [
+    ".",
+    "gallery",
+    "team"
+  ],
+  "keywords": {
+    "logo": [
+      "logo",
+      "brand",
+      "marca"
+    ],
+    "favicon": [
+      "favicon",
+      "icon"
+    ],
+    "hero": [
+      "hero",
+      "principal",
+      "cover",
+      "portada",
+      "banner"
+    ],
+    "team": [
+      "team",
+      "equipo",
+      "staff",
+      "profesor",
+      "profesional"
+    ],
+    "gallery": [
+      "gallery",
+      "galeria",
+      "foto",
+      "image",
+      "imagen"
+    ]
+  }
+}

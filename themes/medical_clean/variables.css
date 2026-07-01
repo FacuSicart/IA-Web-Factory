@@ -1,0 +1,23 @@
+:root {
+  --color-bg: #f0fafa;
+  --color-surface: #ffffff;
+  --color-surface-alt: #e0f5f5;
+  --color-text: #1a3030;
+  --color-text-muted: #4d7070;
+  --color-heading: #0d2020;
+  --color-accent: #0d9488;
+  --color-accent-rgb: 13, 148, 136;
+  --color-accent-hover: #0f766e;
+  --color-accent-shadow: rgba(13,148,136,0.25);
+  --color-border: #b2dfdb;
+  --color-overlay: rgba(13,32,32,0.65);
+  --font-heading: 'Nunito Sans', sans-serif;
+  --font-body: 'Nunito Sans', sans-serif;
+  --spacing-xs: 0.5rem; --spacing-sm: 1rem; --spacing-md: 1.5rem;
+  --spacing-lg: 2rem; --spacing-xl: 3rem; --spacing-2xl: 5rem;
+  --radius-btn: 50px; --radius-card: 12px; --radius-pill: 50px;
+  --shadow-card: 0 2px 12px rgba(13,148,136,0.08);
+  --shadow-card-hover: 0 8px 24px rgba(13,148,136,0.15);
+  --navbar-bg: rgba(240,250,250,0.98);
+  --btn-text: #ffffff;
+}

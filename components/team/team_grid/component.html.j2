@@ -1,0 +1,17 @@
+<section class="team-grid section" id="{{ section_id | default('equipo') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="team-grid__grid">
+      {% for member in data['items'] %}
+      <div class="team-grid__card reveal reveal--delay-{{ loop.index }}">
+        <div class="avatar avatar--lg team-grid__avatar">{{ member['name'][0] | upper }}</div>
+        <strong class="team-grid__name">{{ member['name'] }}</strong>
+        <span class="team-grid__role">{{ member.get('role', '') }}</span>
+        {% if member.get('bio') %}<p class="team-grid__bio">{{ member['bio'] }}</p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

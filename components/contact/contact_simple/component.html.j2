@@ -1,0 +1,16 @@
+<section class="contact-simple section" id="{{ section_id | default('contacto') }}">
+  <div class="container container--narrow">
+    <div class="contact-simple__inner reveal">
+      <h2 class="contact-simple__title">{{ data['headline'] }}</h2>
+      {% if data.get('subtitle') %}<p class="contact-simple__sub">{{ data['subtitle'] }}</p>{% endif %}
+      <div class="contact-simple__ctas">
+        {% if data.get('whatsapp') %}
+        <a href="https://wa.me/{{ data['whatsapp'] | replace('+','') | replace(' ','') | replace('-','') }}" class="btn btn--primary btn--lg" rel="noopener" target="_blank">{{ data.get('cta_label', 'Escribinos por WhatsApp') }}</a>
+        {% endif %}
+        {% if data.get('email') %}
+        <a href="mailto:{{ data['email'] }}" class="btn btn--secondary btn--lg">{{ data['email'] }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>

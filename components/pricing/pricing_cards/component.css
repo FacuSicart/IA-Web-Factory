@@ -1,0 +1,29 @@
+.pricing__grid { align-items: stretch; }
+.pricing__card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border);
+  position: relative;
+  overflow: hidden;
+}
+.pricing__card--featured {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 1px var(--color-accent), var(--shadow-card-hover);
+}
+.pricing__badge {
+  position: absolute;
+  top: 1rem; right: -2rem;
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 3rem;
+  transform: rotate(35deg);
+  letter-spacing: 0.05em;
+}
+.pricing__name { font-size: 1.2rem; margin-bottom: 1rem; color: var(--color-heading); }
+.pricing__price { font-family: var(--font-heading); font-size: 2.25rem; font-weight: 900; color: var(--color-accent); }
+.pricing__period { color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+.pricing__features { list-style: none; display: flex; flex-direction: column; gap: 0.625rem; margin-bottom: 1.5rem; flex: 1; }
+.pricing__features li { display: flex; align-items: flex-start; gap: 0.625rem; font-size: 0.95rem; color: var(--color-text); }
+.pricing__features svg { flex-shrink: 0; color: var(--color-accent); margin-top: 2px; }

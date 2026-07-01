@@ -1,0 +1,1 @@
+{"component": "pricing_cards", "type": "pricing", "fields": {"headline": {"type": "string"}, "body": {"type": "string"}, "cta_text": {"type": "string"}, "cta_link": {"type": "string"}, "plans": {"type": "array", "items": {"name": "string", "price": "string", "period": "string", "features": ["string"], "featured": "boolean"}}}}

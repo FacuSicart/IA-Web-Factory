@@ -1,0 +1,94 @@
+{
+  "site_title": "FitZone Studio | Entrenamiento de alto rendimiento en Palermo",
+  "meta_description": "FitZone Studio en Palermo. Planes flexibles, entrenadores certificados y clases grupales para alcanzar tus objetivos.",
+  "whatsapp_number": null,
+  "address": "Palermo, Buenos Aires",
+  "phone": null,
+  "email": "info@fitzonestudio.com",
+  "instagram": "https://instagram.com/fitzonestudio",
+  "facebook": null,
+  "linkedin": null,
+  "google_maps": null,
+  "website": null,
+  "sections": [
+    {
+      "section_name": "hero",
+      "headline": "Tu mejor versión empieza acá",
+      "body": "Entrenamiento personalizado, clases grupales y el ambiente ideal para transformar tu cuerpo y tu mente. Bienvenido a FitZone Studio.",
+      "cta_text": "Empezá hoy",
+      "cta_link": "#contacto",
+      "items": []
+    },
+    {
+      "section_name": "beneficios",
+      "headline": "Por qué elegir FitZone",
+      "body": "Más que un gimnasio: un ecosistema de bienestar diseñado para ayudarte a crecer.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Entrenadores certificados con más de 5 años de experiencia",
+        "Equipamiento de última generación renovado en 2024",
+        "Clases grupales incluidas en todos los planes",
+        "Seguimiento nutricional personalizado",
+        "Comunidad activa y ambiente motivador",
+        "Flexibilidad de horarios de 6am a 11pm"
+      ]
+    },
+    {
+      "section_name": "planes",
+      "headline": "Elegí tu plan",
+      "body": "Sin contratos largos. Empezá cuando quieras y cambiá de plan en cualquier momento.",
+      "cta_text": "Quiero este plan",
+      "cta_link": "#contacto",
+      "items": [
+        "Plan Starter — Acceso en horarios libres, vestuarios y lockers",
+        "Plan Pro — Acceso ilimitado + todas las clases grupales",
+        "Plan Elite — Todo Pro + entrenamiento personal 3 veces/semana + nutrición"
+      ]
+    },
+    {
+      "section_name": "horarios",
+      "headline": "Horarios de clases",
+      "body": "Clases todos los días para que siempre encuentres tu momento ideal.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Lunes a Viernes: 6:00 - 23:00",
+        "Sábados: 8:00 - 20:00",
+        "Domingos: 9:00 - 15:00"
+      ]
+    },
+    {
+      "section_name": "equipo",
+      "headline": "Nuestros entrenadores",
+      "body": "Profesionales apasionados por ayudarte a alcanzar tus metas.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Sebastián López — Especialista en fuerza y musculación",
+        "Valentina Cruz — Instructora de yoga y pilates",
+        "Rodrigo Méndez — Entrenador funcional y CrossFit"
+      ]
+    },
+    {
+      "section_name": "testimonios",
+      "headline": "Lo que dicen nuestros socios",
+      "body": null,
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Llevo 6 meses en FitZone y bajé 12 kg. Los entrenadores son increíbles. — Mariana G.",
+        "El ambiente es único. Se nota que todos quieren que te vaya bien. — Pablo T.",
+        "Las clases de yoga cambiaron mi vida. Recomiendo 100%. — Florencia R."
+      ]
+    },
+    {
+      "section_name": "contacto",
+      "headline": "¿Listo para comenzar?",
+      "body": "Escribinos y te asesoramos sin compromiso. El primer día es gratis.",
+      "cta_text": "Contactar por WhatsApp",
+      "cta_link": "#contacto",
+      "items": []
+    }
+  ]
+}

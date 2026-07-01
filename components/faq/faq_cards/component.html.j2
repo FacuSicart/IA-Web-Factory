@@ -1,0 +1,15 @@
+<section class="faq-cards section" id="{{ section_id | default('faq') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="faq-cards__grid">
+      {% for item in data['items'] %}
+      <div class="card reveal reveal--delay-{{ loop.index }}">
+        <h3 class="card__title">{{ item['question'] }}</h3>
+        <p class="card__body">{{ item['answer'] }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

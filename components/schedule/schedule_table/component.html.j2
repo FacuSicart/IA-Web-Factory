@@ -1,0 +1,28 @@
+<section class="schedule section" id="{{ section_id | default('horarios') }}">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-accent">{{ data.headline | default('Horarios') }}</h2>
+      {% if data.body %}<p>{{ data.body }}</p>{% endif %}
+    </div>
+    <div class="schedule__wrapper">
+      <table class="schedule__table">
+        <thead>
+          <tr>
+            <th>{{ data.col_day | default('Día') }}</th>
+            <th>{{ data.col_hours | default('Horario') }}</th>
+            {% if data.col_extra %}<th>{{ data.col_extra }}</th>{% endif %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data.rows %}
+          <tr>
+            <td class="schedule__day">{{ row.day }}</td>
+            <td class="schedule__hours">{{ row.hours }}</td>
+            {% if row.extra %}<td>{{ row.extra }}</td>{% endif %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

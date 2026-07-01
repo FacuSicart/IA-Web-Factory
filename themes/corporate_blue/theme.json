@@ -1,0 +1,7 @@
+{
+  "name": "corporate_blue",
+  "display_name": "Corporate Blue",
+  "description": "Professional blue theme for consulting, finance, and enterprise services.",
+  "google_fonts": "Inter:wght@400;500;600;700;800",
+  "recommended_for": ["empresa", "consultora", "finanzas", "contabilidad", "seguros", "inmobiliaria"]
+}

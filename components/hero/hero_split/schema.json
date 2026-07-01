@@ -1,0 +1,14 @@
+{
+  "component": "hero_split",
+  "type": "hero",
+  "fields": {
+    "headline": {"type": "string", "required": true},
+    "body": {"type": "string", "required": false},
+    "badge": {"type": "string", "required": false},
+    "cta_text": {"type": "string", "required": false},
+    "cta_link": {"type": "string", "required": false},
+    "secondary_cta_text": {"type": "string", "required": false},
+    "secondary_cta_link": {"type": "string", "required": false},
+    "stats": {"type": "array", "items": {"value": "string", "label": "string"}, "required": false}
+  }
+}

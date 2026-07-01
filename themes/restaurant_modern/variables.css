@@ -1,0 +1,23 @@
+:root {
+  --color-bg: #160a00;
+  --color-surface: #201000;
+  --color-surface-alt: #2a1500;
+  --color-text: #f0e8d8;
+  --color-text-muted: #a89070;
+  --color-heading: #f8f0e0;
+  --color-accent: #d4a853;
+  --color-accent-rgb: 212, 168, 83;
+  --color-accent-hover: #c09240;
+  --color-accent-shadow: rgba(212,168,83,0.35);
+  --color-border: rgba(212,168,83,0.12);
+  --color-overlay: rgba(22,10,0,0.85);
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Lato', sans-serif;
+  --spacing-xs: 0.5rem; --spacing-sm: 1rem; --spacing-md: 1.5rem;
+  --spacing-lg: 2rem; --spacing-xl: 3rem; --spacing-2xl: 5rem;
+  --radius-btn: 2px; --radius-card: 4px; --radius-pill: 50px;
+  --shadow-card: 0 2px 20px rgba(0,0,0,0.5);
+  --shadow-card-hover: 0 8px 36px rgba(0,0,0,0.7);
+  --navbar-bg: rgba(22,10,0,0.96);
+  --btn-text: #160a00;
+}

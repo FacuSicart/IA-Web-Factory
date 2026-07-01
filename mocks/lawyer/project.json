@@ -1,0 +1,12 @@
+{
+  "business_name": "Estudio Martínez & Asociados",
+  "industry": "lawyer",
+  "location": "Microcentro, Buenos Aires",
+  "site_type": "one_page",
+  "main_goal": "Generar consultas legales de nuevos clientes",
+  "desired_style": "Profesional, confiable y sobrio",
+  "requested_sections": ["hero", "servicios", "nosotros", "faq", "contacto"],
+  "requested_features": ["formulario_contacto", "whatsapp"],
+  "available_assets": {"logo": true, "texts": false, "images": false},
+  "missing_info": ["WhatsApp corporativo", "LinkedIn del socio principal"]
+}

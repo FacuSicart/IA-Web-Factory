@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Page Spec Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["theme", "assets", "business_profile", "pages"],
+  "properties": {
+    "theme": { "type": "string", "minLength": 1 },
+    "assets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["logo", "favicon", "hero", "gallery", "team"],
+      "properties": {
+        "logo": { "type": "string" },
+        "favicon": { "type": "string" },
+        "hero": { "type": "string" },
+        "gallery": { "type": "array", "items": { "type": "string" } },
+        "team": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "business_profile": { "type": "object" },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "sections"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "sections": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": true,
+              "required": ["type", "component", "id", "label", "data"],
+              "properties": {
+                "type": { "type": "string", "minLength": 1 },
+                "component": { "type": "string", "minLength": 1 },
+                "id": { "type": ["string", "null"] },
+                "label": { "type": ["string", "null"] },
+                "data": { "type": "object" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "blueprint_context": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "properties": {
+            "site_type": { "type": ["string", "null"] },
+            "navigation_mode": { "type": ["string", "null"] },
+            "page_strategy": { "type": ["string", "null"] },
+            "content_hierarchy": { "type": ["object", "null"] },
+            "cta_strategy": { "type": ["object", "null"] }
+          }
+        }
+      ]
+    }
+  }
+}

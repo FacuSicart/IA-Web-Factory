@@ -1,0 +1,20 @@
+<section class="faq-accordion section" id="{{ section_id | default('faq') }}">
+  <div class="container container--narrow">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="faq-accordion__list">
+      {% for item in data['items'] %}
+      <details class="faq-accordion__item reveal reveal--delay-{{ loop.index }}">
+        <summary class="faq-accordion__question">
+          {{ item['question'] }}
+          <span class="faq-accordion__icon">+</span>
+        </summary>
+        <div class="faq-accordion__answer">
+          <p>{{ item['answer'] }}</p>
+        </div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>

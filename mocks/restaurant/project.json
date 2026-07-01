@@ -1,0 +1,12 @@
+{
+  "business_name": "La Cantina del Chef",
+  "industry": "restaurant",
+  "location": "San Telmo, Buenos Aires",
+  "site_type": "one_page",
+  "main_goal": "Mostrar el menú, el ambiente y captar reservas del restaurante",
+  "desired_style": "Cálido, sofisticado y apetitoso",
+  "requested_sections": ["hero", "nosotros", "menu", "galeria", "reservas", "ubicacion"],
+  "requested_features": ["formulario_reserva", "galeria_fotos", "mapa_google"],
+  "available_assets": {"logo": true, "texts": false, "images": true},
+  "missing_info": ["Horarios actualizados", "Teléfono de reservas"]
+}

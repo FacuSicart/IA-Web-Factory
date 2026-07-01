@@ -1,0 +1,33 @@
+{
+  "primary_color": "#1a2332",
+  "secondary_color": "#f7f8fa",
+  "accent_color": "#b8860b",
+  "background_color": "#ffffff",
+  "text_color": "#2d3748",
+  "font_heading": "Cormorant Garamond",
+  "font_body": "Source Sans Pro",
+  "visual_tone": "Profesional, confiable y sobrio",
+  "button_style": "sharp",
+  "primary_color_source": "theme",
+  "secondary_color_source": "theme",
+  "accent_color_source": "theme",
+  "typography_source": "theme",
+  "logo_palette": [],
+  "visual_identity": {
+    "mood": { "value": "formal", "source": "industry_recommendation", "confidence": 0.75 },
+    "palette": { "value": "navy_gold", "source": "industry_recommendation", "confidence": 0.75 },
+    "spacing": { "value": "airy", "source": "industry_recommendation", "confidence": 0.75 },
+    "corner_radius": { "value": "sharp", "source": "industry_recommendation", "confidence": 0.75 },
+    "shadow_style": { "value": "minimal", "source": "industry_recommendation", "confidence": 0.75 },
+    "button_style": { "value": "outlined", "source": "industry_recommendation", "confidence": 0.75 },
+    "card_style": { "value": "flat", "source": "industry_recommendation", "confidence": 0.75 },
+    "hero_style": { "value": "editorial", "source": "industry_recommendation", "confidence": 0.75 },
+    "icon_style": { "value": "monochrome", "source": "industry_recommendation", "confidence": 0.75 },
+    "typography_style": { "value": "elegant", "source": "industry_recommendation", "confidence": 0.75 },
+    "animation_level": { "value": "low", "source": "industry_recommendation", "confidence": 0.75 },
+    "imagery_style": { "value": "professional", "source": "industry_recommendation", "confidence": 0.75 },
+    "section_density": { "value": "comfortable", "source": "industry_recommendation", "confidence": 0.75 },
+    "cta_style": { "value": "discrete", "source": "industry_recommendation", "confidence": 0.75 },
+    "background_style": { "value": "clean", "source": "industry_recommendation", "confidence": 0.75 }
+  }
+}

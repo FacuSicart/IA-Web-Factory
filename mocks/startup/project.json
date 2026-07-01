@@ -1,0 +1,12 @@
+{
+  "business_name": "DataFlow SaaS",
+  "industry": "startup",
+  "location": "Buenos Aires (remoto)",
+  "site_type": "one_page",
+  "main_goal": "Captar leads y conversiones para la plataforma SaaS",
+  "desired_style": "Moderno, tech y minimalista",
+  "requested_sections": ["hero", "features", "como_funciona", "precios", "testimonios", "contacto"],
+  "requested_features": ["cta_registro", "demo_request", "pricing_table"],
+  "available_assets": {"logo": true, "texts": false, "images": false},
+  "missing_info": ["Precios definitivos", "URL de demo"]
+}

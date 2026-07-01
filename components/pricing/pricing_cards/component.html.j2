@@ -1,0 +1,29 @@
+<section class="pricing section" id="{{ section_id | default('planes') }}">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-accent">{{ data.headline | default('Nuestros Planes') }}</h2>
+      {% if data.body %}<p>{{ data.body }}</p>{% endif %}
+    </div>
+    <div class="pricing__grid grid grid-3">
+      {% for plan in data.plans %}
+      <div class="card pricing__card {% if plan.featured %}pricing__card--featured{% endif %}">
+        {% if plan.featured %}<div class="pricing__badge">Más popular</div>{% endif %}
+        <h3 class="pricing__name">{{ plan.name }}</h3>
+        {% if plan.price %}<div class="pricing__price">{{ plan.price }}</div>{% endif %}
+        {% if plan.period %}<div class="pricing__period">{{ plan.period }}</div>{% endif %}
+        <ul class="pricing__features">
+          {% for feature in plan.features %}
+          <li>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="currentColor" opacity=".15"/><path d="M5 8l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            {{ feature }}
+          </li>
+          {% endfor %}
+        </ul>
+        {% if data.cta_text %}
+        <a href="{{ data.cta_link | default('#contacto') }}" class="btn {% if plan.featured %}btn-primary{% else %}btn-outline{% endif %}" style="width:100%;justify-content:center;margin-top:auto;">{{ data.cta_text }}</a>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

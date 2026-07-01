@@ -1,0 +1,26 @@
+<section class="pricing-featured section" id="{{ section_id | default('planes') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+      {% if data.get('subtitle') %}<p class="section-header__subtitle reveal reveal--delay-1">{{ data['subtitle'] }}</p>{% endif %}
+    </header>
+    <div class="pricing-featured__grid">
+      {% for plan in data['items'] %}
+      <div class="pricing-featured__card {% if plan.get('featured') %}pricing-featured__card--featured{% endif %} reveal reveal--delay-{{ loop.index }}">
+        {% if plan.get('featured') %}<div class="pricing-featured__badge badge badge--solid">Más popular</div>{% endif %}
+        <div class="pricing-featured__name">{{ plan['name'] }}</div>
+        <div class="pricing-featured__price">
+          <span class="pricing-featured__amount">{{ plan.get('price', '') }}</span>
+          {% if plan.get('period') %}<span class="pricing-featured__period">/{{ plan['period'] }}</span>{% endif %}
+        </div>
+        <ul class="pricing-featured__features">
+          {% for feat in plan.get('features', []) %}
+          <li><span class="pricing-featured__check">✓</span> {{ feat }}</li>
+          {% endfor %}
+        </ul>
+        <a href="#contacto" class="btn {% if plan.get('featured') %}btn--surface{% else %}btn--primary{% endif %} btn--full">{{ plan.get('cta_label', 'Elegir plan') }}</a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

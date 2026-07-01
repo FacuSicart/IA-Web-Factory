@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-cache-files-*/
+.tmp-test/
+tmp/
+logs/
+output/
+workspaces/
+.claude/settings.local.json

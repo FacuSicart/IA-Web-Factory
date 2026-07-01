@@ -1,0 +1,50 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body { font-family: var(--font-body); background: var(--color-bg); color: var(--color-text); line-height: 1.6; }
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 700; line-height: 1.2; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2.5rem); }
+h3 { font-size: clamp(1.1rem, 2vw, 1.5rem); }
+p { max-width: 65ch; }
+
+/* Container */
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+
+/* Section spacing */
+section[id] { scroll-margin-top: 80px; }
+.section { padding: 5rem 0; }
+.section-header { text-align: center; margin-bottom: 3rem; }
+.section-header h2 { margin-bottom: 0.75rem; }
+.section-header p { color: var(--color-text-muted); margin: 0 auto; }
+.section-title-accent { display: inline-block; position: relative; }
+.section-title-accent::after { content: ''; display: block; height: 4px; background: var(--color-accent); border-radius: 2px; margin-top: 0.5rem; width: 60px; }
+
+/* Grid utilities */
+.grid { display: grid; gap: var(--spacing-lg, 2rem); }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+/* Cards */
+.card { background: var(--color-surface); border-radius: var(--radius-card, 12px); padding: 2rem; box-shadow: var(--shadow-card); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card-hover); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.875rem 2rem; border: none; cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 1rem; text-decoration: none; transition: all 0.2s ease; border-radius: var(--radius-btn, 8px); }
+.btn-primary { background: var(--color-accent); color: var(--btn-text, #fff); }
+.btn-primary:hover { background: var(--color-accent-hover); transform: translateY(-2px); box-shadow: 0 8px 20px var(--color-accent-shadow); }
+.btn-outline { background: transparent; color: var(--color-accent); border: 2px solid var(--color-accent); }
+.btn-outline:hover { background: var(--color-accent); color: var(--btn-text, #fff); }
+.btn-lg { padding: 1.1rem 2.5rem; font-size: 1.1rem; }
+
+/* WhatsApp floating button */
+.whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 1000; width: 60px; height: 60px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); text-decoration: none; transition: transform 0.2s ease, box-shadow 0.2s ease; animation: pulse-wa 2s infinite; }
+.whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.6); animation: none; }
+.whatsapp-float svg { width: 30px; height: 30px; fill: #fff; }
+@keyframes pulse-wa { 0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); } 50% { box-shadow: 0 4px 30px rgba(37,211,102,0.7); } }
+
+/* Responsive helpers */
+@media (max-width: 768px) { .section { padding: 3.5rem 0; } .hide-mobile { display: none; } }
+@media (min-width: 769px) { .hide-desktop { display: none; } }

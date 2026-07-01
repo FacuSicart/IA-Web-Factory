@@ -1,0 +1,21 @@
+<section class="pricing-three section" id="{{ section_id | default('planes') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="pricing-three__grid">
+      {% for plan in data['items'] %}
+      <div class="pricing-three__card reveal reveal--delay-{{ loop.index }}">
+        <div class="pricing-three__name">{{ plan['name'] }}</div>
+        <div class="pricing-three__price">{{ plan.get('price', '') }}</div>
+        <ul class="pricing-three__features">
+          {% for feat in plan.get('features', []) %}
+          <li>✓ {{ feat }}</li>
+          {% endfor %}
+        </ul>
+        <a href="#contacto" class="btn btn--{% if plan.get('featured') %}primary{% else %}secondary{% endif %} btn--full">{{ plan.get('cta_label', 'Elegir') }}</a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

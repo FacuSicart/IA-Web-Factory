@@ -1,0 +1,17 @@
+<section class="testimonials section" id="{{ section_id | default('testimonios') }}">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-accent">{{ data.headline | default('Testimonios') }}</h2>
+      {% if data.body %}<p>{{ data.body }}</p>{% endif %}
+    </div>
+    <div class="testimonials__grid grid grid-3">
+      {% for t in data.testimonials %}
+      <div class="card testimonials__card">
+        <div class="testimonials__stars">★★★★★</div>
+        <blockquote class="testimonials__text">"{{ t.text }}"</blockquote>
+        <cite class="testimonials__author">— {{ t.author }}</cite>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

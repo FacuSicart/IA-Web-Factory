@@ -1,0 +1,82 @@
+{
+  "site_title": "Clínica Salud Integral | Medicina Integral en Recoleta",
+  "meta_description": "Clínica Salud Integral en Recoleta, Buenos Aires. Especialidades médicas, profesionales de primer nivel y atención personalizada. Sacá tu turno hoy.",
+  "whatsapp_number": null,
+  "address": "Av. Santa Fe 2450, Recoleta, Buenos Aires",
+  "phone": null,
+  "email": "turnos@saludintegral.com.ar",
+  "instagram": "https://instagram.com/saludintegralclinica",
+  "facebook": null,
+  "linkedin": null,
+  "google_maps": null,
+  "website": null,
+  "sections": [
+    {
+      "section_name": "hero",
+      "headline": "Tu salud, nuestra prioridad",
+      "body": "En Clínica Salud Integral combinamos tecnología de vanguardia con atención humanizada. Más de 15 especialidades médicas bajo un mismo techo.",
+      "cta_text": "Sacar turno",
+      "cta_link": "#contacto",
+      "items": []
+    },
+    {
+      "section_name": "servicios",
+      "headline": "Nuestras especialidades",
+      "body": "Cobertura médica integral para toda la familia.",
+      "cta_text": "Solicitar turno",
+      "cta_link": "#contacto",
+      "items": [
+        "Clínica Médica — control general y prevención",
+        "Cardiología — estudios cardiovasculares y seguimiento",
+        "Ginecología — salud femenina y obstetricia",
+        "Pediatría — atención de recién nacidos a adolescentes",
+        "Traumatología — diagnóstico del aparato locomotor",
+        "Nutrición — planes personalizados y seguimiento"
+      ]
+    },
+    {
+      "section_name": "profesionales",
+      "headline": "Nuestro equipo médico",
+      "body": "Especialistas con formación de posgrado y años de experiencia clínica.",
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Dra. Carolina Fernández — Clínica Médica, directora médica",
+        "Dr. Hernán Bustos — Cardiólogo certificado",
+        "Dra. Verónica Lagos — Ginecóloga y obstetra"
+      ]
+    },
+    {
+      "section_name": "testimonios",
+      "headline": "Lo que dicen nuestros pacientes",
+      "body": null,
+      "cta_text": null,
+      "cta_link": null,
+      "items": [
+        "Excelente atención. Los médicos son profesionales y muy humanos. — Gustavo P.",
+        "La clínica es moderna, limpia y el turno fue fácil de conseguir. — Andrea M.",
+        "Me atendieron rápido y con calidez. Los recomiendo ampliamente. — Roberto S."
+      ]
+    },
+    {
+      "section_name": "ubicacion",
+      "headline": "¿Dónde estamos?",
+      "body": "Ubicados en Recoleta, con fácil acceso en subte, colectivo y estacionamiento en la zona.",
+      "cta_text": "Cómo llegar",
+      "cta_link": "https://maps.google.com/?q=Av+Santa+Fe+2450+Recoleta+Buenos+Aires",
+      "items": [
+        "Av. Santa Fe 2450, Recoleta, Buenos Aires",
+        "Lunes a Viernes: 8:00 - 20:00",
+        "Sábados: 9:00 - 14:00"
+      ]
+    },
+    {
+      "section_name": "contacto",
+      "headline": "Solicitá tu turno",
+      "body": "Escribinos y te asignamos turno en menos de 24 horas. Primera consulta de clínica médica sin cargo.",
+      "cta_text": "Sacar turno por WhatsApp",
+      "cta_link": "#contacto",
+      "items": []
+    }
+  ]
+}

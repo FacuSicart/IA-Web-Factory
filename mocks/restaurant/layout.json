@@ -1,0 +1,11 @@
+{
+  "sections": [
+    {"name": "hero", "order": 1, "is_cta": false, "sub_elements": ["headline", "subheadline", "cta_reserva"]},
+    {"name": "nosotros", "order": 2, "is_cta": false, "sub_elements": ["historia", "chef"]},
+    {"name": "menu", "order": 3, "is_cta": false, "sub_elements": ["platos_destacados"]},
+    {"name": "galeria", "order": 4, "is_cta": false, "sub_elements": ["fotos_platos", "fotos_ambiente"]},
+    {"name": "reservas", "order": 5, "is_cta": true, "sub_elements": ["formulario_reserva", "whatsapp"]},
+    {"name": "ubicacion", "order": 6, "is_cta": false, "sub_elements": ["mapa", "horarios", "direccion"]}
+  ],
+  "main_cta": "Reservar mesa"
+}

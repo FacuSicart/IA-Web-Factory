@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Functional Spec Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["scope", "pages", "sections", "features", "constraints", "pending_questions", "deliverables"],
+  "properties": {
+    "scope": { "type": "string", "minLength": 1 },
+    "pages": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "sections": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "features": { "type": "array", "items": { "type": "string" } },
+    "constraints": { "type": "array", "items": { "type": "string" } },
+    "pending_questions": { "type": "array", "items": { "type": "string" } },
+    "deliverables": { "type": "array", "items": { "type": "string" } },
+    "blueprint_context": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "properties": {
+            "site_type": { "type": ["string", "null"] },
+            "navigation_mode": { "type": ["string", "null"] },
+            "page_strategy": { "type": ["string", "null"] },
+            "pages": { "type": "array" },
+            "page_goals": { "type": "array", "items": { "type": "string" } },
+            "content_distribution": { "type": ["object", "null"] },
+            "required_features_by_page": { "type": "object" },
+            "open_questions": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "solution_type": "one_page",
+  "requested_solution_type": null,
+  "requested_platform": null,
+  "requested_builder": null,
+  "recommended_solution_type": "one_page",
+  "technical_recommendation": {
+    "platform": "html",
+    "builder": "html_onepage",
+    "reason": "Sitio de presentación. HTML estático con CSS/JS es la solución más eficiente y rápida de implementar."
+  },
+  "delivery_recommendation": {
+    "builder": "html_onepage",
+    "reason": "html_onepage está disponible en AI Web Factory."
+  },
+  "fallback_builder": "html_onepage",
+  "decision_source": "system_recommendation",
+  "support_level": "native",
+  "supported_now": true,
+  "can_generate_preview": true,
+  "complexity": "low",
+  "page_strategy": {
+    "mode": "single_page",
+    "estimated_pages": 1
+  },
+  "required_capabilities": {
+    "cms": false,
+    "authentication": false,
+    "roles": false,
+    "payments": false,
+    "inventory": false,
+    "products": false,
+    "orders": false,
+    "booking": false,
+    "blog": false,
+    "contact_form": true,
+    "whatsapp": false,
+    "maps": false,
+    "analytics": true
+  },
+  "architecture_reasoning": [
+    "El tipo de solución requerida es: one_page.",
+    "AI Web Factory puede entregar la solución recomendada (html_onepage) de forma nativa."
+  ],
+  "warnings": [],
+  "open_questions": [
+    "¿Cuál es el número de WhatsApp del negocio?",
+    "¿Cuál es la dirección física del negocio?",
+    "¿Cuál es la propuesta de valor diferencial del producto?"
+  ],
+  "future_builders": []
+}

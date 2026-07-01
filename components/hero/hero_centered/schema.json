@@ -1,0 +1,1 @@
+{"component": "hero_centered", "type": "hero", "fields": {"headline": {"type": "string", "required": true}, "body": {"type": "string", "required": false}, "cta_text": {"type": "string", "required": false}, "cta_link": {"type": "string", "required": false}}}

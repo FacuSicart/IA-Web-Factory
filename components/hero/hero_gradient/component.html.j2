@@ -1,0 +1,10 @@
+<section class="hero-gradient" id="{{ section_id | default('hero') }}">
+  <div class="hero-gradient__bg"></div>
+  <div class="hero-gradient__content container">
+    <h1 class="hero-gradient__title reveal">{{ data['headline'] }}</h1>
+    <p class="hero-gradient__sub reveal reveal--delay-1">{{ data['subheadline'] }}</p>
+    <div class="hero-gradient__ctas reveal reveal--delay-2">
+      <a href="{{ data.get('cta_link', '#contacto') }}" class="btn btn--primary btn--xl">{{ data.get('cta_primary', 'Comenzar') }}</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,29 @@
+:root {
+  --color-bg: #0d0d1a;
+  --color-surface: #1a1a2e;
+  --color-surface-alt: #16213e;
+  --color-text: #eaeaea;
+  --color-text-muted: #9ca3af;
+  --color-heading: #ffffff;
+  --color-accent: #ff6b35;
+  --color-accent-hover: #e55a26;
+  --color-accent-rgb: 255, 107, 53;
+  --color-accent-shadow: rgba(255,107,53,0.35);
+  --color-border: rgba(255,255,255,0.08);
+  --color-overlay: rgba(13,13,26,0.75);
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 5rem;
+  --radius-btn: 8px;
+  --radius-card: 12px;
+  --radius-pill: 50px;
+  --shadow-card: 0 2px 16px rgba(0,0,0,0.4);
+  --shadow-card-hover: 0 8px 32px rgba(0,0,0,0.6);
+  --navbar-bg: rgba(13,13,26,0.95);
+  --btn-text: #ffffff;
+}

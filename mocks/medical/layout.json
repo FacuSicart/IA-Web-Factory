@@ -1,0 +1,11 @@
+{
+  "sections": [
+    {"name": "hero", "order": 1, "is_cta": false, "sub_elements": ["headline", "subheadline", "cta_turno"]},
+    {"name": "servicios", "order": 2, "is_cta": false, "sub_elements": ["especialidad_cards"]},
+    {"name": "profesionales", "order": 3, "is_cta": false, "sub_elements": ["medico_cards"]},
+    {"name": "testimonios", "order": 4, "is_cta": false, "sub_elements": ["testimonial_cards"]},
+    {"name": "ubicacion", "order": 5, "is_cta": false, "sub_elements": ["mapa", "horarios", "transporte"]},
+    {"name": "contacto", "order": 6, "is_cta": true, "sub_elements": ["turno_whatsapp", "email"]}
+  ],
+  "main_cta": "Sacar turno"
+}

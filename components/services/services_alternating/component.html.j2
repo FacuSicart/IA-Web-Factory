@@ -1,0 +1,18 @@
+<section class="services-alternating section" id="{{ section_id | default('servicios') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    {% for item in data['items'] %}
+    <div class="services-alternating__row {% if loop.index % 2 == 0 %}services-alternating__row--reverse{% endif %} reveal">
+      <div class="services-alternating__visual">
+        <div class="services-alternating__num">{{ '%02d' % loop.index }}</div>
+      </div>
+      <div class="services-alternating__text">
+        <h3>{{ item['title'] }}</h3>
+        <p>{{ item['description'] }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>

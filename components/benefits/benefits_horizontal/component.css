@@ -1,0 +1,6 @@
+.benefits-horizontal__list { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ds-space-6); }
+.benefits-horizontal__item { display: flex; gap: var(--ds-space-4); }
+.benefits-horizontal__dot { width: 10px; height: 10px; border-radius: var(--ds-radius-full); background: var(--ds-color-accent); margin-top: 6px; flex-shrink: 0; }
+.benefits-horizontal__title { display: block; font-weight: var(--ds-font-semibold); color: var(--ds-color-heading); margin-bottom: var(--ds-space-1); }
+.benefits-horizontal__desc { font-size: var(--ds-text-sm); color: var(--ds-color-text-muted); }
+@media (max-width: 768px) { .benefits-horizontal__list { grid-template-columns: 1fr; } }

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Business Profile Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["company", "branding", "contact", "assets"],
+  "properties": {
+    "company": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "industry", "location", "target_audience", "tone", "values"],
+      "properties": {
+        "name": { "type": ["string", "null"] },
+        "industry": { "type": "string" },
+        "location": { "type": ["string", "null"] },
+        "target_audience": { "type": "string" },
+        "tone": { "type": "string" },
+        "values": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "branding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["style", "preferred_colors", "logo_available"],
+      "properties": {
+        "style": { "type": "string" },
+        "preferred_colors": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+        },
+        "logo_available": { "type": "boolean" }
+      }
+    },
+    "contact": { "$ref": "#/$defs/contact" },
+    "assets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["logo", "favicon", "images"],
+      "properties": {
+        "logo": { "type": "boolean" },
+        "favicon": { "type": "boolean" },
+        "images": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "$defs": {
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "phone",
+        "whatsapp",
+        "email",
+        "instagram",
+        "facebook",
+        "linkedin",
+        "address",
+        "google_maps",
+        "website"
+      ],
+      "properties": {
+        "phone": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "email": { "type": "string" },
+        "instagram": { "type": "string" },
+        "facebook": { "type": "string" },
+        "linkedin": { "type": "string" },
+        "address": { "type": "string" },
+        "google_maps": { "type": "string" },
+        "website": { "type": "string" }
+      }
+    }
+  }
+}

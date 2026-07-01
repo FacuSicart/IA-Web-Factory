@@ -1,0 +1,15 @@
+<section class="hero-image-left section" id="{{ section_id | default('hero') }}">
+  <div class="container">
+    <div class="hero-image-left__grid">
+      <div class="hero-image-left__image reveal reveal--fade-left">
+        <img src="{{ data.get('image_url') or data.get('hero_image_url') or 'assets/placeholder.svg' }}" alt="{{ data.get('image_alt', 'Imagen') }}" class="hero-image-left__img">
+      </div>
+      <div class="hero-image-left__text reveal reveal--delay-1">
+        {% if data.get('badge') %}<span class="badge" style="margin-bottom:var(--ds-space-4);display:inline-block">{{ data['badge'] }}</span>{% endif %}
+        <h1 class="hero-image-left__title">{{ data['headline'] }}</h1>
+        <p class="hero-image-left__sub">{{ data['subheadline'] }}</p>
+        <a href="{{ data.get('cta_link', '#contacto') }}" class="btn btn--primary btn--lg">{{ data.get('cta_primary', 'Contactar') }}</a>
+      </div>
+    </div>
+  </div>
+</section>

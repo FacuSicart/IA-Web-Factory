@@ -1,0 +1,9 @@
+{
+  "scope": "One page website para estudio de fitness con secciones de hero, beneficios, planes de membresía, horarios de clases, equipo de entrenadores, testimonios y contacto.",
+  "pages": ["index.html"],
+  "sections": ["hero", "beneficios", "planes", "horarios", "equipo", "testimonios", "contacto"],
+  "features": ["botón flotante de WhatsApp", "galería de fotos del estudio", "tabla de horarios de clases", "cards de membresías"],
+  "constraints": ["Sin precios definitivos confirmados", "Número de WhatsApp pendiente"],
+  "pending_questions": ["¿Cuál es el número de WhatsApp?", "¿Cuáles son los precios exactos de los planes?"],
+  "deliverables": ["output/site/index.html", "output/site/styles.css", "output/site/script.js"]
+}

@@ -1,0 +1,10 @@
+{
+  "component": "navbar_modern",
+  "type": "navbar",
+  "fields": {
+    "site_title": {"type": "string", "required": true},
+    "logo_url": {"type": "string", "required": false},
+    "navigation_items": {"type": "array", "items": {"id": "string", "label": "string", "url": "string"}, "required": false},
+    "whatsapp_number": {"type": "string", "required": false}
+  }
+}

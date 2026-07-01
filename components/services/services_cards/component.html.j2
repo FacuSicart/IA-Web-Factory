@@ -1,0 +1,17 @@
+<section class="services-cards section" id="{{ section_id | default('servicios') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+      {% if data.get('subtitle') %}<p class="section-header__subtitle reveal reveal--delay-1">{{ data['subtitle'] }}</p>{% endif %}
+    </header>
+    <div class="services-cards__grid">
+      {% for item in data['items'] %}
+      <div class="card card--accent reveal reveal--delay-{{ loop.index }}">
+        {% if item.get('icon') %}<div class="card__icon">{{ item['icon'] }}</div>{% endif %}
+        <h3 class="card__title">{{ item['title'] }}</h3>
+        <p class="card__body">{{ item['description'] }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

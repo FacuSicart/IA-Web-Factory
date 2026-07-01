@@ -1,0 +1,17 @@
+<section class="benefits section" id="{{ section_id | default('beneficios') }}">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-accent">{{ data.headline | default('Nuestros Beneficios') }}</h2>
+      {% if data.body %}<p>{{ data.body }}</p>{% endif %}
+    </div>
+    <div class="benefits__grid grid grid-3">
+      {% for item in data['items'] %}
+      <div class="card benefits__card">
+        {% if item.icon %}<div class="benefits__icon">{{ item.icon }}</div>{% endif %}
+        <h3 class="benefits__title">{{ item.title }}</h3>
+        {% if item.description %}<p class="benefits__desc">{{ item.description }}</p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

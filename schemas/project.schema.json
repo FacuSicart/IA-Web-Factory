@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "business_name",
+    "industry",
+    "location",
+    "site_type",
+    "main_goal",
+    "desired_style",
+    "requested_sections",
+    "requested_features",
+    "available_assets",
+    "missing_info",
+    "contact"
+  ],
+  "properties": {
+    "business_name": { "type": ["string", "null"] },
+    "industry": { "type": "string", "minLength": 1 },
+    "location": { "type": ["string", "null"] },
+    "site_type": {
+      "type": "string",
+      "enum": ["one_page", "landing", "institutional", "ecommerce", "unknown"]
+    },
+    "main_goal": { "type": "string", "minLength": 1 },
+    "desired_style": { "type": ["string", "null"] },
+    "requested_sections": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "requested_features": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "available_assets": {
+      "type": "object",
+      "additionalProperties": { "type": "boolean" },
+      "required": ["logo", "texts", "images"],
+      "properties": {
+        "logo": { "type": "boolean" },
+        "texts": { "type": "boolean" },
+        "images": { "type": "boolean" }
+      }
+    },
+    "missing_info": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "contact": { "$ref": "#/$defs/contact" }
+  },
+  "$defs": {
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phone", "whatsapp", "email", "instagram", "facebook", "linkedin", "address", "google_maps", "website"],
+      "properties": {
+        "phone": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "email": { "type": "string" },
+        "instagram": { "type": "string" },
+        "facebook": { "type": "string" },
+        "linkedin": { "type": "string" },
+        "address": { "type": "string" },
+        "google_maps": { "type": "string" },
+        "website": { "type": "string" }
+      }
+    }
+  }
+}

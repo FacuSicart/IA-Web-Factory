@@ -1,0 +1,12 @@
+{
+  "business_name": "Clínica Salud Integral",
+  "industry": "medical",
+  "location": "Recoleta, Buenos Aires",
+  "site_type": "one_page",
+  "main_goal": "Captar nuevos pacientes y comunicar especialidades médicas",
+  "desired_style": "Limpio, profesional y confiable",
+  "requested_sections": ["hero", "servicios", "profesionales", "testimonios", "ubicacion", "contacto"],
+  "requested_features": ["turnos_online", "whatsapp", "mapa_google"],
+  "available_assets": {"logo": true, "texts": false, "images": false},
+  "missing_info": ["WhatsApp de turnos", "Sistema de turnos online"]
+}

@@ -1,0 +1,1 @@
+{"component": "contact_form", "type": "contact", "fields": {"headline": {"type": "string"}, "body": {"type": "string"}, "whatsapp_number": {"type": "string"}, "whatsapp_message": {"type": "string"}, "cta_text": {"type": "string"}}}

@@ -1,0 +1,7 @@
+{
+  "name": "startup_gradient",
+  "display_name": "Startup Gradient",
+  "description": "Dark purple tech theme for startups and SaaS products. Pill buttons, gradient accents.",
+  "google_fonts": "Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600",
+  "recommended_for": ["startup", "saas", "tecnologia", "software", "app", "plataforma", "tech", "innovacion"]
+}

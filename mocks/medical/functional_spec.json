@@ -1,0 +1,9 @@
+{
+  "scope": "One page website para clínica médica con hero, especialidades, equipo de profesionales, testimonios, ubicación y contacto para turnos.",
+  "pages": ["index.html"],
+  "sections": ["hero", "servicios", "profesionales", "testimonios", "ubicacion", "contacto"],
+  "features": ["cards de especialidades", "cards de profesionales", "testimonios de pacientes", "mapa de ubicación", "botón WhatsApp para turnos"],
+  "constraints": ["Sin sistema de turnos online integrado", "WhatsApp pendiente"],
+  "pending_questions": ["¿Cuál es el WhatsApp de turnos?", "¿Existe un sistema de turnos online?"],
+  "deliverables": ["output/site/index.html", "output/site/styles.css", "output/site/script.js"]
+}

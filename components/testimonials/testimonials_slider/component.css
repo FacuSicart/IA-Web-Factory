@@ -1,0 +1,8 @@
+.testimonials-slider__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: var(--ds-space-6); scrollbar-width: none; padding-bottom: var(--ds-space-4); }
+.testimonials-slider__track::-webkit-scrollbar { display: none; }
+.testimonials-slider__slide { min-width: min(640px, 90vw); flex-shrink: 0; scroll-snap-align: center; background: var(--ds-color-surface); border: 1px solid var(--ds-color-border); border-radius: var(--radius-card, var(--ds-radius-lg)); padding: var(--ds-space-10); text-align: center; }
+.testimonials-slider__stars { justify-content: center; margin-bottom: var(--ds-space-6); }
+.testimonials-slider__text { font-size: var(--ds-text-lg); color: var(--ds-color-text); line-height: 1.75; margin-bottom: var(--ds-space-6); }
+.testimonials-slider__author { display: flex; align-items: center; justify-content: center; gap: var(--ds-space-4); }
+.testimonials-slider__author strong { display: block; font-weight: var(--ds-font-bold); color: var(--ds-color-heading); }
+.testimonials-slider__author span { font-size: var(--ds-text-sm); color: var(--ds-color-text-muted); }

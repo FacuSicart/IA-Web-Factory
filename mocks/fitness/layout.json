@@ -1,0 +1,12 @@
+{
+  "sections": [
+    {"name": "hero", "order": 1, "is_cta": false, "sub_elements": ["headline", "subheadline", "cta_button", "hero_stats"]},
+    {"name": "beneficios", "order": 2, "is_cta": false, "sub_elements": ["benefit_cards"]},
+    {"name": "planes", "order": 3, "is_cta": false, "sub_elements": ["plan_starter", "plan_pro", "plan_elite"]},
+    {"name": "horarios", "order": 4, "is_cta": false, "sub_elements": ["tabla_horarios"]},
+    {"name": "equipo", "order": 5, "is_cta": false, "sub_elements": ["trainer_cards"]},
+    {"name": "testimonios", "order": 6, "is_cta": false, "sub_elements": ["testimonial_cards"]},
+    {"name": "contacto", "order": 7, "is_cta": true, "sub_elements": ["boton_whatsapp", "email", "instagram"]}
+  ],
+  "main_cta": "Empezá hoy"
+}

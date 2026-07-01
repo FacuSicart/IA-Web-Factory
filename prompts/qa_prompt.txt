@@ -1,0 +1,6 @@
+QA rules for generated websites:
+1. No empty sections (sections with no headline and no body)
+2. At least one CTA must exist
+3. No placeholder text like "Lorem ipsum" or "[TEXTO]"
+4. WhatsApp links must have a real number (not "0" or empty)
+5. Address should be present if location was mentioned

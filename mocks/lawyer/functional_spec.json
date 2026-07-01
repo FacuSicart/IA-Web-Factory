@@ -1,0 +1,9 @@
+{
+  "scope": "One page website para estudio jurídico con presentación de servicios legales, perfil del equipo, preguntas frecuentes y formulario de contacto.",
+  "pages": ["index.html"],
+  "sections": ["hero", "servicios", "nosotros", "faq", "contacto"],
+  "features": ["formulario de contacto", "sección FAQ", "LinkedIn del equipo", "mapa de ubicación"],
+  "constraints": ["Sin fotos del equipo disponibles", "WhatsApp corporativo pendiente"],
+  "pending_questions": ["¿Cuál es el WhatsApp de contacto?", "¿Hay LinkedIn de los socios?"],
+  "deliverables": ["output/site/index.html", "output/site/styles.css", "output/site/script.js"]
+}

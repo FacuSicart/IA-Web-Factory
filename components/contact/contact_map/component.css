@@ -1,0 +1,7 @@
+.contact-map__grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: var(--ds-space-12); align-items: start; }
+.contact-map__detail { margin-bottom: var(--ds-space-5); color: var(--ds-color-text); }
+.contact-map__detail strong { color: var(--ds-color-heading); display: block; margin-bottom: var(--ds-space-1); }
+.contact-map__detail a { color: var(--ds-color-accent); }
+.contact-map__map iframe { border-radius: var(--radius-card, var(--ds-radius-lg)); }
+.contact-map__placeholder { background: var(--ds-color-surface); border: 1px solid var(--ds-color-border); border-radius: var(--radius-card, var(--ds-radius-lg)); height: 350px; display: flex; align-items: center; justify-content: center; color: var(--ds-color-text-muted); }
+@media (max-width: 768px) { .contact-map__grid { grid-template-columns: 1fr; } }

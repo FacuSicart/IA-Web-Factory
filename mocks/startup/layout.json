@@ -1,0 +1,11 @@
+{
+  "sections": [
+    {"name": "hero", "order": 1, "is_cta": false, "sub_elements": ["headline", "subheadline", "cta_registro", "hero_stats"]},
+    {"name": "features", "order": 2, "is_cta": false, "sub_elements": ["feature_cards"]},
+    {"name": "como_funciona", "order": 3, "is_cta": false, "sub_elements": ["pasos"]},
+    {"name": "precios", "order": 4, "is_cta": false, "sub_elements": ["plan_starter", "plan_pro", "plan_enterprise"]},
+    {"name": "testimonios", "order": 5, "is_cta": false, "sub_elements": ["customer_quotes"]},
+    {"name": "contacto", "order": 6, "is_cta": true, "sub_elements": ["formulario_demo", "email"]}
+  ],
+  "main_cta": "Empezar gratis"
+}

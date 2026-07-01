@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Branding Artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "primary_color",
+    "secondary_color",
+    "accent_color",
+    "background_color",
+    "text_color",
+    "font_heading",
+    "font_body",
+    "visual_tone",
+    "button_style",
+    "primary_color_source",
+    "secondary_color_source",
+    "accent_color_source",
+    "typography_source",
+    "logo_palette"
+  ],
+  "properties": {
+    "primary_color": { "$ref": "#/$defs/color" },
+    "secondary_color": { "$ref": "#/$defs/color" },
+    "accent_color": { "$ref": "#/$defs/color" },
+    "background_color": { "$ref": "#/$defs/color" },
+    "text_color": { "$ref": "#/$defs/color" },
+    "font_heading": { "type": "string", "minLength": 1 },
+    "font_body": { "type": "string", "minLength": 1 },
+    "visual_tone": { "type": "string", "minLength": 1 },
+    "button_style": { "type": "string", "enum": ["rounded", "pill", "sharp"] },
+    "primary_color_source": { "$ref": "#/$defs/source" },
+    "secondary_color_source": { "$ref": "#/$defs/source" },
+    "accent_color_source": { "$ref": "#/$defs/source" },
+    "typography_source": { "type": "string", "enum": ["client", "theme", "ai"] },
+    "logo_palette": { "type": "array", "items": { "$ref": "#/$defs/color" } },
+    "visual_identity": {
+      "type": "object",
+      "additionalProperties": { "$ref": "#/$defs/vi_property" }
+    }
+  },
+  "$defs": {
+    "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "source": { "type": "string", "enum": ["client", "logo", "theme", "ai"] },
+    "vi_property": {
+      "type": "object",
+      "required": ["value", "source", "confidence"],
+      "additionalProperties": false,
+      "properties": {
+        "value": { "type": "string" },
+        "source": {
+          "type": "string",
+          "enum": ["client_explicit", "existing_brand", "industry_recommendation", "system_default"]
+        },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    }
+  }
+}

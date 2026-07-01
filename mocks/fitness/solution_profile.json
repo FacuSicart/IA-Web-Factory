@@ -1,0 +1,53 @@
+{
+  "solution_type": "one_page",
+  "requested_solution_type": null,
+  "requested_platform": null,
+  "requested_builder": null,
+  "recommended_solution_type": "one_page",
+  "technical_recommendation": {
+    "platform": "html",
+    "builder": "html_onepage",
+    "reason": "Sitio de presentaciÃ³n. HTML estÃ¡tico con CSS/JS es la soluciÃ³n mÃ¡s eficiente y rÃ¡pida de implementar."
+  },
+  "delivery_recommendation": {
+    "builder": "html_onepage",
+    "reason": "html_onepage estÃ¡ disponible en AI Web Factory."
+  },
+  "fallback_builder": "html_onepage",
+  "decision_source": "system_recommendation",
+  "support_level": "native",
+  "supported_now": true,
+  "can_generate_preview": true,
+  "complexity": "low",
+  "page_strategy": {
+    "mode": "single_page",
+    "estimated_pages": 1
+  },
+  "required_capabilities": {
+    "cms": false,
+    "authentication": false,
+    "roles": false,
+    "payments": false,
+    "inventory": false,
+    "products": false,
+    "orders": false,
+    "booking": false,
+    "blog": false,
+    "contact_form": true,
+    "whatsapp": false,
+    "maps": true,
+    "analytics": false
+  },
+  "architecture_reasoning": [
+    "El tipo de soluciÃ³n requerida es: one_page.",
+    "AI Web Factory puede entregar la soluciÃ³n recomendada (html_onepage) de forma nativa."
+  ],
+  "warnings": [],
+  "open_questions": [
+    "Â¿CuÃ¡l es el nÃºmero de WhatsApp del negocio?",
+    "Â¿CuÃ¡les son los planes y precios actuales?",
+    "Â¿CuÃ¡l es la direcciÃ³n exacta del gimnasio?"
+  ],
+  "future_builders": []
+}
+

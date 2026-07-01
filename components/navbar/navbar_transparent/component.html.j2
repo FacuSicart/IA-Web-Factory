@@ -1,0 +1,14 @@
+<nav class="navbar-transparent" id="{{ section_id | default('navbar') }}">
+  <div class="navbar-transparent__inner container">
+    <a href="#hero" class="navbar-transparent__brand">{% if data.get('logo_url') %}<img src="{{ data['logo_url'] }}" alt="{{ data['brand'] }}" class="navbar-transparent__logo">{% else %}{{ data['brand'] }}{% endif %}</a>
+    <button class="navbar-transparent__toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar-transparent__links" role="list">
+      {% for item in data['navigation_items'] %}
+      <li><a href="{{ item['url'] }}">{{ item['label'] }}</a></li>
+      {% endfor %}
+    </ul>
+    <a href="{{ data.get('cta_link', '#contacto') }}" class="btn btn--secondary btn--sm">{{ data.get('cta_label', 'Reservar') }}</a>
+  </div>
+</nav>

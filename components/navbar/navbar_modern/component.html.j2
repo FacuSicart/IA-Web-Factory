@@ -1,0 +1,22 @@
+<nav class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="#hero" class="navbar__brand">
+      {% if data.logo_url %}
+        <img src="{{ data.logo_url }}" alt="{{ data.site_title }}" class="navbar__logo">
+      {% else %}
+        <span class="navbar__title">{{ data.site_title | default('Mi Sitio') }}</span>
+      {% endif %}
+    </a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar__menu" id="navMenu">
+      {% for item in data.navigation_items %}
+      <li><a href="#{{ item.id }}" class="navbar__link">{{ item.label }}</a></li>
+      {% endfor %}
+      {% if data.whatsapp_number %}
+      <li><a href="https://wa.me/{{ data.whatsapp_number }}" class="btn btn-primary navbar__cta" target="_blank" rel="noopener">WhatsApp</a></li>
+      {% endif %}
+    </ul>
+  </div>
+</nav>

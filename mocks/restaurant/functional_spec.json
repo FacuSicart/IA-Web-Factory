@@ -1,0 +1,9 @@
+{
+  "scope": "One page website para restaurante con hero de ambiente, sección nosotros, menú destacado, galería de platos, formulario de reservas y ubicación.",
+  "pages": ["index.html"],
+  "sections": ["hero", "nosotros", "menu", "galeria", "reservas", "ubicacion"],
+  "features": ["galería de fotos de platos", "mapa de ubicación", "botón de reservas", "horarios de atención"],
+  "constraints": ["Sin teléfono de reservas confirmado", "Horarios pendientes de actualización"],
+  "pending_questions": ["¿Cuál es el teléfono de reservas?", "¿Cuáles son los horarios exactos?"],
+  "deliverables": ["output/site/index.html", "output/site/styles.css", "output/site/script.js"]
+}

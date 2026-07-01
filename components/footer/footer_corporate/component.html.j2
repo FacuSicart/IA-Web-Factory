@@ -1,0 +1,26 @@
+<footer class="footer-corporate" id="{{ section_id | default('footer') }}">
+  <div class="footer-corporate__top">
+    <div class="container">
+      <div class="footer-corporate__grid">
+        <div>
+          <a href="#hero" class="footer-corporate__brand">{{ data['brand'] }}</a>
+          {% if data.get('tagline') %}<p class="footer-corporate__tagline">{{ data['tagline'] }}</p>{% endif %}
+        </div>
+        <nav class="footer-corporate__nav">
+          {% for item in data.get('navigation_items', []) %}
+          <a href="{{ item['url'] }}">{{ item['label'] }}</a>
+          {% endfor %}
+        </nav>
+        <div class="footer-corporate__contact">
+          {% if data.get('email') %}<a href="mailto:{{ data['email'] }}" class="footer-corporate__link">{{ data['email'] }}</a>{% endif %}
+          {% if data.get('phone') %}<span class="footer-corporate__link">{{ data['phone'] }}</span>{% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-corporate__bottom">
+    <div class="container">
+      <span>&copy; <span class="js-year">2025</span> {{ data['brand'] }}. Todos los derechos reservados.</span>
+    </div>
+  </div>
+</footer>

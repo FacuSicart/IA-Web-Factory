@@ -1,0 +1,9 @@
+{
+  "scope": "One page website corporativo con hero institucional, servicios de consultoría, presentación del equipo directivo, casos de éxito y formulario de contacto B2B.",
+  "pages": ["index.html"],
+  "sections": ["hero", "servicios", "nosotros", "clientes", "contacto"],
+  "features": ["hero institucional", "cards de servicios", "sección de equipo directivo", "logos de clientes", "formulario de contacto B2B"],
+  "constraints": ["Sin logos de clientes autorizados aún", "Teléfono corporativo pendiente"],
+  "pending_questions": ["¿Qué clientes pueden mencionarse como referencia?", "¿Cuál es el teléfono corporativo?"],
+  "deliverables": ["output/site/index.html", "output/site/styles.css", "output/site/script.js"]
+}

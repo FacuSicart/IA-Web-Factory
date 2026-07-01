@@ -1,0 +1,10 @@
+{
+  "sections": [
+    {"name": "hero", "order": 1, "is_cta": false, "sub_elements": ["headline", "tagline", "cta_contacto"]},
+    {"name": "servicios", "order": 2, "is_cta": false, "sub_elements": ["servicio_cards", "metodologia"]},
+    {"name": "nosotros", "order": 3, "is_cta": false, "sub_elements": ["historia", "equipo_directivo", "numeros"]},
+    {"name": "clientes", "order": 4, "is_cta": false, "sub_elements": ["logos_clientes", "casos_exito"]},
+    {"name": "contacto", "order": 5, "is_cta": true, "sub_elements": ["formulario_b2b", "datos_contacto"]}
+  ],
+  "main_cta": "Contactar"
+}

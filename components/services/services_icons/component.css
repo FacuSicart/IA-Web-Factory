@@ -1,0 +1,5 @@
+.services-icons__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--ds-space-6); }
+.services-icons__item { display: flex; gap: var(--ds-space-5); align-items: flex-start; }
+.services-icons__title { font-size: var(--ds-text-lg); font-weight: var(--ds-font-bold); color: var(--ds-color-heading); margin-bottom: var(--ds-space-2); }
+.services-icons__desc { color: var(--ds-color-text-muted); line-height: 1.65; font-size: var(--ds-text-sm); }
+@media (max-width: 768px) { .services-icons__grid { grid-template-columns: 1fr; } }

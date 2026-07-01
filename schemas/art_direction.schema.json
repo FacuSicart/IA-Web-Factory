@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "art_direction.schema.json",
+  "title": "ArtDirection",
+  "description": "Art Director evaluation artifact — read-only critique of the generated proposal.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "score",
+    "approval_status",
+    "summary",
+    "evaluated_artifacts",
+    "strengths",
+    "issues",
+    "recommendations",
+    "scores",
+    "blocking_reasons",
+    "open_questions",
+    "architecture_reasoning"
+  ],
+  "properties": {
+    "score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "approval_status": {
+      "type": "string",
+      "enum": ["approved", "needs_revision", "rejected"]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluated_artifacts": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "strengths": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "issues": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/art_direction_issue" }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/art_direction_recommendation" }
+    },
+    "scores": { "$ref": "#/$defs/art_direction_scores" },
+    "blocking_reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "architecture_reasoning": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "$defs": {
+    "art_direction_issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["severity", "area", "target", "problem", "evidence", "recommendation", "related_artifacts"],
+      "properties": {
+        "severity": {
+          "type": "string",
+          "enum": ["low", "medium", "high", "critical"]
+        },
+        "area": {
+          "type": "string",
+          "enum": [
+            "strategy", "structure", "hierarchy", "visual_identity",
+            "copy", "conversion", "components", "assets", "accessibility", "consistency"
+          ]
+        },
+        "target": { "type": "string", "minLength": 1 },
+        "problem": { "type": "string", "minLength": 1 },
+        "evidence": { "type": "string", "minLength": 1 },
+        "recommendation": { "type": "string", "minLength": 1 },
+        "related_artifacts": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "art_direction_recommendation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["priority", "type", "target", "recommendation", "reason", "requires_regeneration"],
+      "properties": {
+        "priority": {
+          "type": "string",
+          "enum": ["low", "medium", "high"]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "layout", "visual_identity", "copy", "component_selection",
+            "cta", "content_distribution", "asset_usage", "accessibility"
+          ]
+        },
+        "target": { "type": "string", "minLength": 1 },
+        "recommendation": { "type": "string", "minLength": 1 },
+        "reason": { "type": "string", "minLength": 1 },
+        "requires_regeneration": { "type": "boolean" }
+      }
+    },
+    "art_direction_scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "strategic_alignment",
+        "visual_identity_fit",
+        "content_hierarchy",
+        "conversion_clarity",
+        "component_fit",
+        "asset_usage",
+        "consistency"
+      ],
+      "properties": {
+        "strategic_alignment": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "visual_identity_fit": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "content_hierarchy": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "conversion_clarity": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "component_fit": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "asset_usage": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "consistency": { "type": "integer", "minimum": 0, "maximum": 100 }
+      }
+    }
+  }
+}

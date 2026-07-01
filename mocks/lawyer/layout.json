@@ -1,0 +1,10 @@
+{
+  "sections": [
+    {"name": "hero", "order": 1, "is_cta": false, "sub_elements": ["headline", "tagline", "cta_consulta"]},
+    {"name": "servicios", "order": 2, "is_cta": false, "sub_elements": ["servicio_cards"]},
+    {"name": "nosotros", "order": 3, "is_cta": false, "sub_elements": ["historia", "valores", "equipo"]},
+    {"name": "faq", "order": 4, "is_cta": false, "sub_elements": ["preguntas_frecuentes"]},
+    {"name": "contacto", "order": 5, "is_cta": true, "sub_elements": ["formulario_contacto", "datos_contacto"]}
+  ],
+  "main_cta": "Solicitar consulta"
+}

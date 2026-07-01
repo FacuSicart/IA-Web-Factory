@@ -1,0 +1,28 @@
+.hero-gradient {
+  position: relative; min-height: 100vh; display: flex; align-items: center;
+  overflow: hidden; background: var(--ds-color-page-bg);
+}
+.hero-gradient__bg {
+  position: absolute; inset: -20%;
+  background: conic-gradient(from 180deg at 50% 50%,
+    rgba(var(--color-accent-rgb,139,92,246),0.3) 0deg,
+    transparent 120deg,
+    rgba(var(--color-accent-rgb,139,92,246),0.15) 240deg,
+    transparent 360deg);
+  animation: gradient-spin 20s linear infinite;
+  filter: blur(60px);
+}
+@keyframes gradient-spin { to { transform: rotate(360deg); } }
+.hero-gradient__content {
+  position: relative; z-index: 1;
+  padding-top: calc(var(--ds-navbar-height) + var(--ds-space-20));
+  padding-bottom: var(--ds-space-20); text-align: center;
+}
+.hero-gradient__title {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  background: linear-gradient(135deg, var(--ds-color-heading) 0%, var(--ds-color-accent) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  margin-bottom: var(--ds-space-6);
+}
+.hero-gradient__sub { font-size: clamp(1rem, 2vw, 1.35rem); color: var(--ds-color-text-muted); max-width: 560px; margin: 0 auto var(--ds-space-10); }
+.hero-gradient__ctas { display: flex; gap: var(--ds-space-4); justify-content: center; flex-wrap: wrap; }

@@ -1,0 +1,24 @@
+<section class="contact-map section" id="{{ section_id | default('contacto') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="contact-map__grid">
+      <div class="contact-map__info reveal">
+        {% if data.get('phone') %}<div class="contact-map__detail"><strong>Teléfono:</strong> {{ data['phone'] }}</div>{% endif %}
+        {% if data.get('email') %}<div class="contact-map__detail"><strong>Email:</strong> <a href="mailto:{{ data['email'] }}">{{ data['email'] }}</a></div>{% endif %}
+        {% if data.get('address') %}<div class="contact-map__detail"><strong>Dirección:</strong> {{ data['address'] }}</div>{% endif %}
+        {% if data.get('whatsapp') %}
+        <a href="https://wa.me/{{ data['whatsapp'] | replace('+','') | replace(' ','') | replace('-','') }}" class="btn btn--primary" style="margin-top:var(--ds-space-8)" rel="noopener" target="_blank">WhatsApp</a>
+        {% endif %}
+      </div>
+      <div class="contact-map__map reveal reveal--delay-2">
+        {% if data.get('map_url') %}
+        <iframe src="{{ data['map_url'] }}" width="100%" height="350" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de ubicación"></iframe>
+        {% else %}
+        <div class="contact-map__placeholder"><span>Mapa de ubicación</span></div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,1 @@
+{"component": "team_cards", "type": "team", "fields": {"headline": {"type": "string"}, "body": {"type": "string"}, "members": {"type": "array", "items": {"name": "string", "role": "string", "bio": "string"}}}}

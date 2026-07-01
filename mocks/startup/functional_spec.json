@@ -1,0 +1,9 @@
+{
+  "scope": "Landing page para producto SaaS con hero de conversión, features, cómo funciona, pricing, testimonios y formulario de demo.",
+  "pages": ["index.html"],
+  "sections": ["hero", "features", "como_funciona", "precios", "testimonios", "contacto"],
+  "features": ["hero con CTA de registro", "cards de features", "pricing table con 3 planes", "testimonios de clientes", "formulario de demo"],
+  "constraints": ["Sin precios confirmados", "URL de registro pendiente"],
+  "pending_questions": ["¿Cuáles son los precios finales?", "¿Cuál es la URL de registro?"],
+  "deliverables": ["output/site/index.html", "output/site/styles.css", "output/site/script.js"]
+}

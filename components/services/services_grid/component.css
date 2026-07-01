@@ -1,0 +1,7 @@
+.services-grid__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ds-space-1); }
+.services-grid__item { padding: var(--ds-space-8); border: 1px solid var(--ds-color-border); transition: var(--ds-transition-base); }
+.services-grid__item:hover { background: var(--ds-color-surface); }
+.services-grid__num { display: block; font-size: var(--ds-text-xs); font-weight: var(--ds-font-black); color: var(--ds-color-accent); letter-spacing: 0.1em; margin-bottom: var(--ds-space-3); }
+.services-grid__title { font-size: var(--ds-text-xl); font-weight: var(--ds-font-bold); color: var(--ds-color-heading); margin-bottom: var(--ds-space-3); }
+.services-grid__desc { color: var(--ds-color-text-muted); font-size: var(--ds-text-sm); line-height: 1.7; }
+@media (max-width: 768px) { .services-grid__grid { grid-template-columns: 1fr; } }

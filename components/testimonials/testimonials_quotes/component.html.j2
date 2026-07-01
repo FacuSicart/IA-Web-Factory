@@ -1,0 +1,22 @@
+<section class="testimonials-quotes section" id="{{ section_id | default('testimonios') }}">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="reveal">{{ data['headline'] }}</h2>
+    </header>
+    <div class="testimonials-quotes__grid">
+      {% for item in data['items'] %}
+      <div class="testimonials-quotes__card reveal reveal--delay-{{ loop.index }}">
+        <div class="testimonials-quotes__icon">"</div>
+        <p class="testimonials-quotes__text">{{ item['text'] }}</p>
+        <div class="testimonials-quotes__author">
+          <div class="avatar">{{ item['author'][0] | upper }}</div>
+          <div>
+            <strong class="testimonials-quotes__name">{{ item['author'] }}</strong>
+            <span class="testimonials-quotes__role">{{ item.get('role', '') }}</span>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

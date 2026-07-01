@@ -1,0 +1,7 @@
+{
+  "name": "fitness_light",
+  "display_name": "Fitness Light",
+  "description": "Light warm theme for gyms and fitness studios. Orange accent on white.",
+  "google_fonts": "Montserrat:wght@400;600;700;900&family=Open+Sans:wght@400;500;600",
+  "recommended_for": ["gimnasio", "fitness", "pilates", "crossfit", "yoga"]
+}

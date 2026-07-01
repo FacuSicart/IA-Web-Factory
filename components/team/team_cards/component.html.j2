@@ -1,0 +1,18 @@
+<section class="team section" id="{{ section_id | default('profesores') }}">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-accent">{{ data.headline | default('Nuestro Equipo') }}</h2>
+      {% if data.body %}<p>{{ data.body }}</p>{% endif %}
+    </div>
+    <div class="team__grid grid grid-3">
+      {% for member in data.members %}
+      <div class="card team__card">
+        <div class="team__avatar">{{ member.name[0] | upper }}</div>
+        <h3 class="team__name">{{ member.name }}</h3>
+        <p class="team__role">{{ member.role }}</p>
+        {% if member.bio %}<p class="team__bio">{{ member.bio }}</p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
